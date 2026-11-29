@@ -68,11 +68,13 @@ public class PlayerController : MonoBehaviour
     private Collider2D col;
     private float moveInput;
     private bool isGrounded;
+    public bool EstaEnSuelo => isGrounded;
     private bool jumpRequested;
     private bool shootRequested;
     private bool aimUp;
     private bool aimDown;
     private bool shootPoseFrozen;
+    private bool frozenAimUp, frozenAimDown;   // puntería con la que se congeló la pose
     private bool jumpKeyPressed;
     private bool isGolpeando;
     private int lastGolpeIndex = -1;
@@ -107,7 +109,6 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         moveInput = 0f;
-        bool movementKeyPressed = false;
         bool golpeKeyPressed = false;
 
         Keyboard keyboard = Keyboard.current;
@@ -123,11 +124,6 @@ public class PlayerController : MonoBehaviour
 
             aimUp = keyboard.wKey.isPressed || keyboard.upArrowKey.isPressed;
             aimDown = keyboard.sKey.isPressed || keyboard.downArrowKey.isPressed;
-
-            movementKeyPressed = keyboard.wKey.wasPressedThisFrame || keyboard.aKey.wasPressedThisFrame ||
-                keyboard.sKey.wasPressedThisFrame || keyboard.dKey.wasPressedThisFrame ||
-                keyboard.upArrowKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame ||
-                keyboard.leftArrowKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame;
         }
         else
         {
@@ -136,10 +132,13 @@ public class PlayerController : MonoBehaviour
             jumpKeyPressed = false;
         }
 
-        if (shootPoseFrozen && (movementKeyPressed || jumpKeyPressed))
+        // La pose de disparo quieto se suelta en cuanto cambia algo: se mueve, deja el suelo, salta o
+        // cambia la puntería. Antes solo se soltaba al PRESIONAR una tecla en ese cuadro: si la tecla ya
+        // estaba presionada, o caía de una orilla, se desplazaba con el Animator apagado, sin animación.
+        if (shootPoseFrozen && (moveInput != 0f || !isGrounded || jumpKeyPressed ||
+            aimUp != frozenAimUp || aimDown != frozenAimDown))
         {
-            shootPoseFrozen = false;
-            if (animator != null) animator.enabled = true;
+            SoltarPoseDisparo();
         }
 
         if (isGolpeando)
@@ -148,21 +147,26 @@ public class PlayerController : MonoBehaviour
             jumpRequested = false;
             shootRequested = false;
         }
-        else if (golpeKeyPressed && !shootPoseFrozen &&
-            GameManager.Instance != null && GameManager.Instance.HasTubo)
+        else if (golpeKeyPressed && GameManager.Instance != null && GameManager.Instance.HasTubo)
         {
+            SoltarPoseDisparo();
             StartCoroutine(GolpeConTubo());
         }
 
         if (moveInput > 0f) spriteRenderer.flipX = false;
         else if (moveInput < 0f) spriteRenderer.flipX = true;
 
-        if (animator != null && !shootPoseFrozen && !isGolpeando && disparoAvanzandoRoutine == null)
+        // Los parámetros se actualizan SIEMPRE. Antes se dejaban de actualizar mientras corría la animación
+        // de disparar avanzando, y las transiciones del Animator usaban valores viejos: por ejemplo, al
+        // cambiar a disparar hacia arriba avanzando, "DisparoArriba" seguía en falso y el Animator saltaba
+        // de inmediato a Correr aunque la bala saliera hacia arriba.
+        if (animator != null)
         {
             animator.SetBool(IsMovingHash, moveInput != 0f);
             animator.SetBool(IsGroundedHash, isGrounded);
-            animator.SetBool(DisparoArribaHash, aimUp);
-            animator.SetBool(DisparoAgachadoHash, aimDown);
+            // Durante el golpe no se apunta: así ninguna transición desde "Any State" lo interrumpe
+            animator.SetBool(DisparoArribaHash, aimUp && !isGolpeando);
+            animator.SetBool(DisparoAgachadoHash, aimDown && !isGolpeando);
         }
 
         if (shootRequested)
@@ -172,6 +176,29 @@ public class PlayerController : MonoBehaviour
         }
 
         UpdatePasos();
+    }
+
+    private void SoltarPoseDisparo()
+    {
+        if (!shootPoseFrozen) return;
+        shootPoseFrozen = false;
+        if (animator != null) animator.enabled = true;
+    }
+
+    // Al morir el jugador se desactiva y Unity corta sus corrutinas a la mitad: sin esto quedaban
+    // "isGolpeando" o la rutina de disparo marcados para siempre y, al reaparecer, el personaje no se
+    // movía o se quedaba sin animaciones.
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        disparoAvanzandoRoutine = null;
+        currentAvanzandoState = null;
+        isGolpeando = false;
+        shootPoseFrozen = false;
+        jumpRequested = false;
+        shootRequested = false;
+        if (animator != null) animator.enabled = true;
+        if (pasosSource != null) pasosSource.Pause();
     }
 
     // Pausa en lugar de detener para que al volver a correr los pasos sigan donde iban
@@ -253,7 +280,9 @@ public class PlayerController : MonoBehaviour
 
     private void Shoot()
     {
-        if (animator != null)
+        // En el aire solo sale la bala: la animación de salto sigue (antes se ponía la de correr
+        // disparando o se congelaba la pose de disparo en pleno salto)
+        if (animator != null && isGrounded)
         {
             if (moveInput != 0f)
             {
@@ -286,6 +315,8 @@ public class PlayerController : MonoBehaviour
                 animator.Update(0f);
                 animator.enabled = false;
                 shootPoseFrozen = true;
+                frozenAimUp = aimUp;
+                frozenAimDown = aimDown;
             }
         }
 
@@ -334,7 +365,9 @@ public class PlayerController : MonoBehaviour
 
         float duration = animator.GetCurrentAnimatorStateInfo(0).length;
         float elapsed = 0f;
-        while (elapsed < duration && moveInput != 0f)
+        // Termina antes si se detiene o deja el suelo: el Animator pasa solo a Idle / Saltar /
+        // pose de apuntar con sus transiciones (los parámetros ya están al día)
+        while (elapsed < duration && moveInput != 0f && isGrounded)
         {
             elapsed += Time.deltaTime;
             yield return null;
@@ -343,31 +376,10 @@ public class PlayerController : MonoBehaviour
         disparoAvanzandoRoutine = null;
         currentAvanzandoState = null;
 
-        if (!isGolpeando)
-        {
-            if (moveInput != 0f)
-            {
-                animator.Play(CorrerStateName, 0, 0f);
-            }
-            else if (aimUp)
-            {
-                animator.Play(DisparoArribaStateName, 0, 0f);
-                animator.Update(0f);
-                animator.enabled = false;
-                shootPoseFrozen = true;
-            }
-            else if (aimDown)
-            {
-                animator.Play(DisparoAgachadoStateName, 0, 0f);
-                animator.Update(0f);
-                animator.enabled = false;
-                shootPoseFrozen = true;
-            }
-            else
-            {
-                animator.Play(IdleStateName, 0, 0f);
-            }
-        }
+        // Si sigue corriendo en el suelo, vuelve a correr (si apunta arriba o abajo, el "Any State"
+        // lo pasa de inmediato a la animación de avanzar apuntando)
+        if (!isGolpeando && isGrounded && moveInput != 0f)
+            animator.Play(CorrerStateName, 0, 0f);
     }
 
     private IEnumerator GolpeConTubo()
