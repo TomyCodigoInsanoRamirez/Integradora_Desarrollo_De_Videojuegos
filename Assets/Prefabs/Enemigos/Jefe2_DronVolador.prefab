@@ -4628,6 +4628,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8663030353672195256}
   - component: {fileID: 4517301161353230920}
+  - component: {fileID: 8044768301992720155}
+  - component: {fileID: 4484100958352030888}
   m_Layer: 8
   m_Name: Visual
   m_TagString: Untagged
@@ -4699,7 +4701,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 68568bb9b6d3a5f4596739bbc1181ddd, type: 3}
+  m_Sprite: {fileID: -367241624, guid: 68fbc18696446ae43a3205472df863b5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4710,6 +4712,40 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &8044768301992720155
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2838546749553855610}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e6e00e482a7f7c846a816fb582b68aef, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4484100958352030888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2838546749553855610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fef423d3feacb4342ab279152cf64c9d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JefeAnimador
 --- !u!1 &3967652300650924561
 GameObject:
   m_ObjectHideFlags: 0
@@ -4877,6 +4913,7 @@ MonoBehaviour:
   cooldownLlamado: 12
   escotilla: {fileID: 1263221474898465232}
   spriteRenderer: {fileID: 4517301161353230920}
+  animador: {fileID: 4484100958352030888}
   colliderCuerpo: {fileID: 2150169920448635518}
   chispasRecalentado: {fileID: 3860119821921105866}
   blindajeRoto: {fileID: 632107272553922275}

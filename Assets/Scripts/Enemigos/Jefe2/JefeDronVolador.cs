@@ -77,6 +77,7 @@ public class JefeDronVolador : JefeBase
 
     [Header("Referencias")]
     [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] private JefeAnimador animador;   // animaciones de sprites (opcional)
     [SerializeField] private Collider2D colliderCuerpo;
     [SerializeField] private ParticleSystem chispasRecalentado;
     [SerializeField] private ParticleSystem blindajeRoto;
@@ -130,12 +131,22 @@ public class JefeDronVolador : JefeBase
         rb.bodyType = RigidbodyType2D.Kinematic;
         rb.interpolation = RigidbodyInterpolation2D.Interpolate;
         if (spriteRenderer == null) spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        if (animador == null) animador = GetComponentInChildren<JefeAnimador>();
         if (colliderCuerpo == null) colliderCuerpo = GetComponent<Collider2D>();
         visual = spriteRenderer != null ? spriteRenderer.transform : transform;
         mpb = new MaterialPropertyBlock();
         posicionInicial = transform.position;
         ReiniciarValores();
         Mirar(true);
+        Anim("Vuelo");
+    }
+
+    private bool Animado => animador != null && animador.TieneAnimaciones;
+
+    // Cambia la animación del sprite si existe (duracion > 0: la ajusta a ese tiempo)
+    private void Anim(string nombre, float duracion = 0f)
+    {
+        if (animador != null) animador.Reproducir(nombre, duracion);
     }
 
     private void ReiniciarValores()
@@ -183,6 +194,7 @@ public class JefeDronVolador : JefeBase
         if (spriteRenderer != null) spriteRenderer.color = Color.white;
         ReiniciarValores();
         Mirar(true);
+        Anim("Vuelo");
         AvisarVida(vida, vidaMaxima);
     }
 
@@ -230,6 +242,7 @@ public class JefeDronVolador : JefeBase
     private IEnumerator RutinaMuerte()
     {
         sinBalanceo = true;
+        Anim("Muerte", 1.4f);
         for (int i = 0; i < 4; i++)
         {
             Explosion(transform.position + (Vector3)Random.insideUnitCircle * 1.8f, 0.7f);
@@ -243,7 +256,9 @@ public class JefeDronVolador : JefeBase
         {
             vy -= 22f * Time.deltaTime;
             rb.MovePosition(rb.position + new Vector2(giro * -1.5f, vy) * Time.deltaTime);
-            visual.Rotate(0f, 0f, giro * 140f * Time.deltaTime);
+            // Con la animación de muerte solo se ladea un poco; sin ella cae girando
+            if (!Animado) visual.Rotate(0f, 0f, giro * 140f * Time.deltaTime);
+            else visual.localRotation = Quaternion.RotateTowards(visual.localRotation, Quaternion.Euler(0f, 0f, giro * 20f), 60f * Time.deltaTime);
             yield return null;
         }
         Explosion(transform.position, 1.6f);
@@ -289,6 +304,8 @@ public class JefeDronVolador : JefeBase
         if (estado != Estado.Muerte)
         {
             float inclinacion = -Mathf.Clamp(velocidadActual.x / Mathf.Max(0.1f, velocidadPicada), -1f, 1f) * inclinacionMaxima;
+            // La animación de picada ya viene inclinada: solo se ladea mientras vuela
+            if (Animado && estado != Estado.Vuelo) inclinacion = 0f;
             visual.localRotation = Quaternion.Euler(0f, 0f, inclinacion);
             visual.localPosition = temblor > 0f ? (Vector3)(Random.insideUnitCircle * 0.06f * temblor) : Vector3.zero;
         }
@@ -322,6 +339,7 @@ public class JefeDronVolador : JefeBase
     private IEnumerator RutinaVuelo(float duracion)
     {
         estado = Estado.Vuelo;
+        Anim("Vuelo");
         float fin = Time.time + duracion;
         float destinoX = ElegirDestinoX();
         while (Time.time < fin)
@@ -394,9 +412,12 @@ public class JefeDronVolador : JefeBase
         MirarJugador();
         // Aviso: el ojo se pone rojo y parpadea
         float t = 0f, dur = avisoRafaga / MultVelocidad;
+        Anim("AvisoRafaga", dur);
         while (t < dur) { t += Time.deltaTime; aviso = Mathf.Clamp01(t / dur); yield return null; }
         aviso = 0f;
 
+        // Si aún no hay animación de ráfaga se queda en la pose de apuntar del aviso
+        Anim("Rafaga");
         SoundFX.Play(sonidoDisparo);
         float intervalo = intervaloBalas / MultVelocidad;
         for (int i = 0; i < balasPorCanon; i++)
@@ -435,6 +456,7 @@ public class JefeDronVolador : JefeBase
         SoundFX.Play(sonidoAvisoPicada);
         // Aviso: tiembla y se pone rojo
         float t = 0f, dur = avisoPicada / Mathf.Lerp(1f, MultVelocidad, 0.5f);
+        Anim("AvisoPicada", dur);
         while (t < dur) { t += Time.deltaTime; aviso = Mathf.Clamp01(t / dur); temblor = 1f; yield return null; }
         aviso = 0f;
 
@@ -442,6 +464,7 @@ public class JefeDronVolador : JefeBase
         Vector2 destino = new Vector2(jugador != null ? jugador.position.x : rb.position.x, sueloY + alturaPicada);
         if (!float.IsInfinity(limiteIzq)) destino.x = Mathf.Clamp(destino.x, limiteIzq + margenParedes * 0.6f, limiteDer - margenParedes * 0.6f);
         SoundFX.Play(sonidoPicada);
+        Anim("Picada");
         sinBalanceo = true;
         bool golpeo = false;
         float limite = Time.time + 3f;
@@ -458,6 +481,7 @@ public class JefeDronVolador : JefeBase
 
         // Recalentado: queda abajo y vulnerable
         estado = Estado.Recalentado;
+        Anim("Recalentado");
         if (chispasRecalentado != null) chispasRecalentado.Play(true);
         t = 0f;
         while (t < duracionRecalentado) { t += Time.deltaTime; temblor = 0.35f; yield return null; }
@@ -465,6 +489,7 @@ public class JefeDronVolador : JefeBase
 
         // Sube de nuevo a su altura de vuelo
         estado = Estado.Vuelo;
+        Anim("Vuelo");
         while (rb.position.y < sueloY + alturaVuelo - 0.2f)
         {
             velocidadActual = new Vector2(0f, velocidadVuelo * 1.5f);
@@ -503,6 +528,7 @@ public class JefeDronVolador : JefeBase
     {
         estado = Estado.Alarma;
         SoundFX.Play(sonidoAlarma);
+        Anim("Llamado", 0.7f + 0.35f * Mathf.Max(1, maxRobots - RobotsVivos()));
         float t = 0f;
         while (t < 0.7f) { t += Time.deltaTime; aviso = 0.5f + 0.5f * Mathf.Sin(t * 20f); yield return null; }
         aviso = 0f;
@@ -522,6 +548,7 @@ public class JefeDronVolador : JefeBase
         estado = Estado.Alarma;
         SoundFX.Play(sonidoAlarma);
         CameraFollow.Shake(0.3f, 0.6f);
+        Anim("Alarma", 1.6f);
         float t = 0f;
         while (t < 1.6f) { t += Time.deltaTime; aviso = 0.5f + 0.5f * Mathf.Sin(t * 14f); temblor = 0.6f; yield return null; }
         aviso = 0f;

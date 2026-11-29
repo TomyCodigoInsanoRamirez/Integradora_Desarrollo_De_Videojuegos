@@ -1,0 +1,214 @@
+HOJAS DE SPRITES QUE FALTAN PARA LOS JEFES
+==========================================
+
+El Jefe 1 (Centinela de Acceso) ya tiene todas sus animaciones. Faltan las de los jefes 2, 3, 4 y 5,
+que hoy son una sola imagen fija que el código mueve (balanceo, inclinación, temblor).
+
+Total: 33 hojas (Jefe 2: 9 | Jefe 3: 11 | Jefe 4: 9 | Jefe 5: 4)
+
+------------------------------------------------------------------
+FORMATO DE TODAS LAS HOJAS (igual que las del Jefe 1)
+------------------------------------------------------------------
+- Una hoja PNG de 1280 x 1280 px con fondo transparente.
+- Cuadrícula de 5 x 5 = 25 cuadros de 256 x 256 px, ordenados de izquierda a derecha y de arriba abajo.
+- Pixel art, sin suavizado ni desenfoque.
+- El personaje se ve igual en todos los cuadros: mismo tamaño, mismos colores y mismo diseño
+  que su imagen de referencia (la ruta va en cada jefe; súbela a la herramienta junto con el prompt).
+- El personaje queda centrado, con los pies (o la base) siempre a la misma altura en todos los cuadros.
+  La cámara no se mueve.
+- NO dibujar: fuego que sale del arma, balas, proyectiles, explosiones grandes, humo, chispas ni
+  tinte rojo de "fase 2". Todo eso lo pone el juego por encima.
+- Las que dicen LOOP deben repetirse sin salto: el último cuadro empalma con el primero.
+
+Los prompts están en inglés porque la mayoría de estas herramientas lo entienden mejor.
+Antes de cada prompt hay un resumen en español. Copia desde "Prompt:" hasta el final del bloque.
+
+Párrafo común que va al inicio de todos los prompts (ya va incluido completo en cada prompt):
+  "Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames
+  (256x256 each, left to right, top to bottom). Same character design, colors and scale as the
+  reference image in every frame, centered, feet/base at the same height in every frame, static
+  camera, no muzzle fire, no projectiles, no smoke, no explosions."
+
+
+==================================================================
+JEFE 2 - DRON VOLADOR REFORZADO (Nivel 2)
+Referencia: Assets/Arte/Niveles/Nivel2/boss_ref_dron_volador_reforzado.png
+Mira a la DERECHA (el ojo rojo grande está del lado derecho).
+Descripción: dron blindado verde militar y gris con óxido, 4 hélices con propulsores naranjas,
+ojo rojo a la derecha, rejilla naranja caliente a la izquierda, sirena roja arriba, dos
+ametralladoras de cañón doble abajo y una escotilla en la panza con un robot pequeño dentro.
+El código ya lo inclina y lo balancea: NO lo dibujes inclinado salvo donde se indica.
+==================================================================
+
+[J2-01] Dron_Vuelo  (LOOP)  -> también se usa en reposo
+Resumen: flota en el lugar; hélices girando y propulsores parpadeando.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, hovering in place. The four rotors spin fast (blurred blades rotating), the orange thruster flames under each rotor flicker in size, the small red siren on top blinks slowly, the red eye glows softly. Very subtle 1-2 pixel up and down bob. Seamless loop.
+
+[J2-02] Dron_AvisoRafaga  (1 vez)
+Resumen: antes de disparar, el ojo se pone rojo intenso y los cañones apuntan.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, preparing to shoot. The two twin-barrel guns under the body rotate slightly forward and lock into aiming position, the red eye grows brighter and pulses three times, small vents open on the gun housings. Rotors keep spinning. Ends holding the aimed pose.
+
+[J2-03] Dron_Rafaga  (LOOP mientras dispara)
+Resumen: los dos cañones giran y retroceden como ametralladora.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, firing both twin-barrel guns. The barrels spin like a gatling gun and kick back with recoil on alternating frames, the gun housings vibrate, the red eye stays bright. Do not draw bullets or muzzle flashes. Rotors keep spinning. Seamless loop.
+
+[J2-04] Dron_AvisoPicada  (1 vez)
+Resumen: se prepara para lanzarse en picada: tiembla y los propulsores se encienden al máximo.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, charging up for a dive attack. The body shakes with small 1-2 pixel jitters, the four thruster flames grow long and turn white-yellow, the orange grill on the back glows brighter, the red eye flashes. Rotors spin faster. Ends at maximum charge.
+
+[J2-05] Dron_Picada  (LOOP mientras cae)
+Resumen: se lanza en diagonal hacia abajo, con los propulsores a tope.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, diving down at high speed, nose tilted about 30 degrees down. The rotors are pushed back, the thruster flames are long and streaming backwards, speed lines are NOT drawn. Small vibration of the armor plates. Seamless loop.
+
+[J2-06] Dron_Recalentado  (LOOP)
+Resumen: quedó abajo después de la picada, sobrecalentado y vulnerable.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, overheated and weak after crashing low. It hovers heavily and sags a little, the rotors spin slowly and unevenly, the thruster flames sputter on and off, the orange grill and armor seams glow red-hot and pulse, the red eye flickers like it is malfunctioning. Seamless loop.
+
+[J2-07] Dron_Llamado  (1 vez)
+Resumen: abre la escotilla de la panza y suelta un robot volador pequeño.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, deploying a minion. The hatch on its belly slides open, the small green robot inside with a red eye drops out and falls out of the bottom of the frame, then the hatch closes again. Rotors keep spinning, the red siren on top blinks.
+
+[J2-08] Dron_Alarma  (1 vez, al pasar a fase 2 con 50% de vida)
+Resumen: se enfurece: sirena roja girando, tiembla, ojo muy brillante.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, entering rage mode. The red siren on top spins and flashes strongly, the whole body shakes, armor plates rattle, the red eye flares to full brightness, all four thruster flames burst bigger for a moment. Ends in an aggressive, slightly raised pose.
+
+[J2-09] Dron_Muerte  (1 vez)
+Resumen: se descompone en el aire, pierde hélices y cae.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Armored military drone facing right, being destroyed. Armor plates crack and pop off, one rotor breaks and stops spinning, then the others slow down and stop, the thruster flames die out, the red eye flickers and goes dark, the body tilts and drops toward the bottom of the frame. Last frame: broken, dark, motionless drone.
+
+
+==================================================================
+JEFE 3 - ROBOT LANZALLAMAS (Nivel 3)
+Referencia: Assets/Arte/Niveles/Nivel3/boss_ref_robot_lanzallamas.png
+Mira a la DERECHA (el lanzallamas apunta a la derecha).
+Descripción: robot bípedo grande, verde militar y gris con detalles naranjas, ojo rojo,
+tanque rojo de combustible con símbolo de flama en la espalda, conectado con mangueras
+naranjas a un lanzallamas grande que sostiene con ambos brazos.
+El chorro de fuego, las bolas de fuego, el humo y las chispas los pone el juego: no los dibujes.
+La pequeña llama de la punta de la referencia solo va donde se indica.
+==================================================================
+
+[J3-01] Lanzallamas_Idle  (LOOP)
+Resumen: parado, respirando, con el arma lista.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, standing idle holding its flamethrower. Slow mechanical breathing: the torso rises and lowers 1-2 pixels, the hoses sway slightly, the red eye blinks once, the flame symbol on the red back tank glows softly. Feet do not move. No flame at the nozzle. Seamless loop.
+
+[J3-02] Lanzallamas_Caminar  (LOOP)
+Resumen: camina pesado hacia la derecha.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, walking cycle in place (it does not travel across the frame). Heavy, slow stomping steps: legs alternate, the body bobs down on each footfall, the back tank and hoses bounce with the weight, the flamethrower stays pointed forward. No flame at the nozzle. Seamless loop.
+
+[J3-03] Lanzallamas_AvisoLlamarada  (1 vez)
+Resumen: tiembla y la boquilla se enciende con una llama piloto pequeña.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, preparing to spray fire. It plants its feet wider, braces the flamethrower with both arms and raises it slightly, the hoses fill and pulse orange, the back tank vibrates, and a small blue-orange pilot flame lights up at the nozzle tip and grows a little. Small body shaking. Ends braced and ready to fire.
+
+[J3-04] Lanzallamas_Llamarada  (LOOP mientras echa fuego)
+Resumen: sostiene el arma firme mientras sale el fuego (el chorro lo pone el juego).
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, firing its flamethrower continuously. Braced stance, the gun shakes with strong recoil vibration, the hoses pulse with fuel, the back tank rattles, the red eye is bright. Only a small bright flame core right at the nozzle tip; do NOT draw the long fire stream. Seamless loop.
+
+[J3-05] Lanzallamas_Recalentado  (LOOP)
+Resumen: después de la llamarada queda sobrecalentado y expuesto.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, overheated after firing. The flamethrower barrel droops downward and glows red-hot, the robot hunches forward panting, vents on the shoulders open, the back tank glows, the red eye flickers weakly. No flame at the nozzle. Seamless loop.
+
+[J3-06] Lanzallamas_LanzarBolas  (1 vez)
+Resumen: el tanque de la espalda lanza bolas de fuego hacia arriba (las bolas las pone el juego).
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, launching fireballs from its back. It crouches slightly, the top cap of the red back tank opens like a mortar, the tank kicks upward with recoil three times in a row (one per launch) while the robot's body jolts down each time, then the cap closes. Do not draw the fireballs. No flame at the nozzle.
+
+[J3-07] Lanzallamas_AvisoEmbestida  (1 vez)
+Resumen: se agacha y baja el hombro antes de cargar.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, preparing to charge forward. It lowers its body, leans forward, pulls the flamethrower close to its chest, drags one foot back like a bull ready to charge, the red eye flashes bright red. Shaking with tension. Ends in a low crouched charging pose.
+
+[J3-08] Lanzallamas_Embestida  (LOOP mientras corre)
+Resumen: corre inclinado hacia adelante, muy rápido.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, running fast in a charging tackle, in place (does not travel across the frame). Body leaned strongly forward, shoulder first, flamethrower tucked against the chest, long heavy strides, back tank and hoses bouncing. Seamless loop.
+
+[J3-09] Lanzallamas_Aturdido  (LOOP)
+Resumen: chocó contra la compuerta: está mareado y tambaleándose.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, dazed after crashing into a wall. It wobbles in place, the head tilts from side to side, the red eye flickers and spins, the flamethrower hangs low from one hand, the knees buckle a little. Seamless loop.
+
+[J3-10] Lanzallamas_Alarma  (1 vez, al pasar a fase 2 con 50% de vida)
+Resumen: se enfurece: levanta el arma y ruge.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, entering rage mode. It stomps once, raises the flamethrower high above its head, throws its head back as if roaring, the red eye flares, the hoses and back tank glow orange. Ends in an aggressive pose with the gun lowered back to aim forward.
+
+[J3-11] Lanzallamas_Muerte  (1 vez)
+Resumen: el tanque revienta y cae de espaldas.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Heavy flamethrower robot facing right, being destroyed. The back tank cracks and bursts open, the hoses snap and whip around, armor pieces fall off, the robot staggers, drops the flamethrower and falls backwards onto its back, staying inside the frame. The red eye fades out. Last frame: broken robot lying on its back, motionless.
+
+(Son 11 hojas contando la de LanzarBolas; si quieres ahorrar, AvisoEmbestida y Alarma se pueden
+ omitir: el código las sustituye con temblor.)
+
+
+==================================================================
+JEFE 4 - DESTRUCTOR (Nivel 4)
+Referencia: Assets/Arte/Niveles/Nivel4/boss_destructor_cuerpo.png
+Mira a la DERECHA.
+Descripción: robot gigante de demolición, verde militar con óxido, franjas de peligro amarillas
+y negras, núcleo naranja brillante en el pecho, ojo rojo pequeño, brazo izquierdo con una
+garra enorme y brazo derecho (el del lado al que mira) con la mano abierta.
+MUY IMPORTANTE: la bola de demolición y la cadena son piezas aparte que mueve el juego.
+NO las dibujes: la mano derecha solo hace el gesto de sostener, jalar o lanzar.
+==================================================================
+
+[J4-01] Destructor_Idle  (LOOP)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, standing idle. Its right hand (front side) is closed as if holding a chain, but no chain or ball is drawn. Slow heavy breathing: shoulders rise and fall 1-2 pixels, the orange chest core pulses brighter and dimmer, the red eye blinks once. Feet do not move. Seamless loop.
+
+[J4-02] Destructor_Caminar  (LOOP)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, slow heavy walking cycle in place (does not travel across the frame). Each step shakes the whole body, shoulders sway, the big claw arm swings slightly, the front hand stays closed as if holding a chain (no chain or ball drawn), the chest core glows. Seamless loop.
+
+[J4-03] Destructor_AvisoBolazo  (1 vez)
+Resumen: echa el brazo hacia atrás, por encima del hombro, para lanzar la bola.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, winding up a throw. It twists its torso back and raises its front arm (right hand, closed as if gripping a chain) behind and above its shoulder, the claw arm goes forward for balance, knees bend, chest core glows brighter. No chain or ball drawn. Ends holding the wound-up pose.
+
+[J4-04] Destructor_LanzarBolazo  (1 vez)
+Resumen: lanza el brazo hacia adelante con fuerza.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, throwing forward with full force. From a wound-up pose, it swings the front arm over its shoulder and down forward, torso twists forward, steps into the throw, then holds the follow-through pose with the arm extended forward and the hand open. No chain or ball drawn.
+
+[J4-05] Destructor_JalarCadena  (LOOP)  -> cuando la bola queda atascada
+Resumen: jala con fuerza una cadena invisible; queda expuesto.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, struggling to pull back a heavy stuck chain. Both hands grip an invisible chain in front of it, it leans back, legs braced, pulling in strong jerks, the body shakes with strain, the chest core flickers, steam vents open on the shoulders (vents only, no smoke). No chain or ball drawn. Seamless loop.
+
+[J4-06] Destructor_Barrido  (LOOP mientras gira la bola)
+Resumen: hace girar la bola alrededor suyo con el brazo levantado.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, swinging a wrecking ball in circles around itself. Feet planted wide, the front arm is raised and makes a big circular motion overhead like a hammer thrower, the torso rotates following the arm, the claw arm is pulled in close. No chain or ball drawn. Seamless loop.
+
+[J4-07] Destructor_Pisoton  (1 vez)
+Resumen: se agacha, salta y cae con fuerza al piso.
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, ground pound attack. Frames 1-8: it crouches low, arms pulled back, charging up. Frames 9-14: it leaps up (body near the top of the frame, legs tucked). Frames 15-18: it slams down onto its feet with both fists hitting the ground, small dust and debris pieces burst at its feet. Frames 19-25: it slowly rises back to its standing pose. No chain or ball drawn.
+
+[J4-08] Destructor_Alarma  (1 vez, al pasar a fase 2 con 50% de vida)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, entering rage mode. It beats its chest with the claw arm, raises both arms, the orange chest core flares to full brightness, the red eye glows bright, the warning stripes flash. Ends in an aggressive wide stance. No chain or ball drawn.
+
+[J4-09] Destructor_Muerte  (1 vez)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Giant demolition robot facing right, being destroyed. The chest core cracks and flickers, armor plates fall off, the arms go limp, it staggers and falls to its knees, then slumps forward resting on the claw arm, staying inside the frame. The core and eye go dark. Last frame: kneeling, motionless wreck.
+
+(Son 9 hojas; se puede omitir Alarma si quieres ahorrar.)
+
+
+==================================================================
+JEFE 5 - ADO-342 (Nivel 5, jefe final)
+Referencia: Assets/Arte/Niveles/Nivel5/boss_ado342_seated_throne.png
+Vista de FRENTE, sentado en su trono. NUNCA se levanta ni se mueve de lugar.
+Descripción: androide humanoide negro y musculoso con líneas rojas brillantes, cabeza
+ovalada lisa con un solo ojo rojo (el punto débil en la frente), sentado en un trono negro
+alto lleno de cables negros con anillos rojos que caen hasta el piso.
+El brillo del ojo cuando está expuesto también lo agrega el juego; en las hojas solo se ve
+el ojo encendido o apagado.
+==================================================================
+
+[J5-01] ADO342_Idle  (LOOP)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Front view of a black humanoid android seated on a cable throne. It stays seated and still except for slow breathing (chest rises and falls 1-2 pixels). The red glowing lines on its body and the red rings on the cables pulse slowly in a wave from the bottom of the throne up to the android. The single red eye is small and dim. Seamless loop.
+
+[J5-02] ADO342_Alarma  (1 vez)  -> cuando llama una oleada de robots
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Front view of a black humanoid android seated on a cable throne, calling its army. Still seated, it raises its right hand from the armrest and points forward with an open palm, the red eye flashes three times, all the red lines on its body and on the cables flash bright red in sync, the cables twitch. Then it lowers the hand back to the armrest.
+
+[J5-03] ADO342_Expuesto  (LOOP)  -> momento vulnerable
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Front view of a black humanoid android seated on a cable throne, exposed and vulnerable. It leans its head slightly forward, the single red eye on its forehead opens wide and glows big and bright, pulsing; the red lines on its body dim, the cables go still, its hands grip the armrests tightly. Seamless loop.
+
+[J5-04] ADO342_Muerte  (1 vez)
+Prompt: Pixel art sprite sheet, 1280x1280 PNG, transparent background, 5x5 grid of 25 frames (256x256 each, left to right, top to bottom). Same character design, colors and scale as the reference image in every frame, centered, feet/base at the same height in every frame, static camera, no muzzle fire, no projectiles, no smoke, no explosions. Front view of a black humanoid android seated on a cable throne, defeated. The red eye cracks and flickers, the red lines on its body and cables go dark one by one from top to bottom, a few cables detach and fall, the android slumps in the throne, its head drops forward and its arms fall off the armrests. Last frame: lifeless android slumped in a dark throne, no red lights.
+
+
+------------------------------------------------------------------
+CUANDO TENGAS LAS HOJAS
+------------------------------------------------------------------
+Ponlas en Assets/Arte/Enemigos/JefeN/ (como las del Jefe 1) con el nombre del bloque
+(por ejemplo Dron_Vuelo.png) y avísame. Yo las corto en 25 cuadros, armo los Animator
+Controllers y conecto cada animación con el estado del jefe en su script.
