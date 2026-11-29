@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: eb09234e9a83bea4fbf05b1ed2a9b44a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5098420345510807090
+    second: jefe 3-lanzallamas_lanzarbolas_0
+  - first:
+      213: -347769362694649417
+    second: jefe 3-lanzallamas_lanzarbolas_1
+  - first:
+      213: 1495277560006540783
+    second: jefe 3-lanzallamas_lanzarbolas_2
+  - first:
+      213: 7812555908991209950
+    second: jefe 3-lanzallamas_lanzarbolas_3
+  - first:
+      213: -4843340212802962959
+    second: jefe 3-lanzallamas_lanzarbolas_4
+  - first:
+      213: 4767157357965840695
+    second: jefe 3-lanzallamas_lanzarbolas_5
+  - first:
+      213: 2421342766687842595
+    second: jefe 3-lanzallamas_lanzarbolas_6
+  - first:
+      213: -1176727949489908806
+    second: jefe 3-lanzallamas_lanzarbolas_7
+  - first:
+      213: 4861312341613402941
+    second: jefe 3-lanzallamas_lanzarbolas_8
+  - first:
+      213: -4112980505294045301
+    second: jefe 3-lanzallamas_lanzarbolas_9
+  - first:
+      213: 4410002271245261126
+    second: jefe 3-lanzallamas_lanzarbolas_10
+  - first:
+      213: -773101448303155707
+    second: jefe 3-lanzallamas_lanzarbolas_11
+  - first:
+      213: -3195182654464585479
+    second: jefe 3-lanzallamas_lanzarbolas_12
+  - first:
+      213: -9089837252154612424
+    second: jefe 3-lanzallamas_lanzarbolas_13
+  - first:
+      213: 2817474167295796362
+    second: jefe 3-lanzallamas_lanzarbolas_14
+  - first:
+      213: 7691345788901724147
+    second: jefe 3-lanzallamas_lanzarbolas_15
+  - first:
+      213: 4231004950710879420
+    second: jefe 3-lanzallamas_lanzarbolas_16
+  - first:
+      213: -3176726801275408085
+    second: jefe 3-lanzallamas_lanzarbolas_17
+  - first:
+      213: 3160694111223507836
+    second: jefe 3-lanzallamas_lanzarbolas_18
+  - first:
+      213: 5075881774106044406
+    second: jefe 3-lanzallamas_lanzarbolas_19
+  - first:
+      213: 8205613270181742600
+    second: jefe 3-lanzallamas_lanzarbolas_20
+  - first:
+      213: 594799498311421409
+    second: jefe 3-lanzallamas_lanzarbolas_21
+  - first:
+      213: 3890213530236401161
+    second: jefe 3-lanzallamas_lanzarbolas_22
+  - first:
+      213: -2199500190719175061
+    second: jefe 3-lanzallamas_lanzarbolas_23
+  - first:
+      213: 4985927562624945442
+    second: jefe 3-lanzallamas_lanzarbolas_24
+  - first:
+      213: -3178586125927221974
+    second: jefe 3-lanzallamas_lanzarbolas_25
+  - first:
+      213: 7529262092705833459
+    second: jefe 3-lanzallamas_lanzarbolas_26
+  - first:
+      213: -3463908577661518692
+    second: jefe 3-lanzallamas_lanzarbolas_27
+  - first:
+      213: -2177803349086685905
+    second: jefe 3-lanzallamas_lanzarbolas_28
+  - first:
+      213: 6533740576399240342
+    second: jefe 3-lanzallamas_lanzarbolas_29
+  - first:
+      213: 6022648105522951296
+    second: jefe 3-lanzallamas_lanzarbolas_30
+  - first:
+      213: 1955566641125183057
+    second: jefe 3-lanzallamas_lanzarbolas_31
+  - first:
+      213: -7791351317317868273
+    second: jefe 3-lanzallamas_lanzarbolas_32
+  - first:
+      213: 2267884788059437649
+    second: jefe 3-lanzallamas_lanzarbolas_33
+  - first:
+      213: -8137863887554123044
+    second: jefe 3-lanzallamas_lanzarbolas_34
+  - first:
+      213: 5233119062176856413
+    second: jefe 3-lanzallamas_lanzarbolas_35
+  - first:
+      213: 4341975838073634295
+    second: jefe 3-lanzallamas_lanzarbolas_36
+  - first:
+      213: 9173747205998235674
+    second: jefe 3-lanzallamas_lanzarbolas_37
+  - first:
+      213: -2427766549098008223
+    second: jefe 3-lanzallamas_lanzarbolas_38
+  - first:
+      213: -4056459440981737291
+    second: jefe 3-lanzallamas_lanzarbolas_39
+  - first:
+      213: -5609891070283742864
+    second: jefe 3-lanzallamas_lanzarbolas_40
+  - first:
+      213: 496534441258510921
+    second: jefe 3-lanzallamas_lanzarbolas_41
+  - first:
+      213: -1207171706747356248
+    second: jefe 3-lanzallamas_lanzarbolas_42
+  - first:
+      213: 2549016531338999915
+    second: jefe 3-lanzallamas_lanzarbolas_43
+  - first:
+      213: -6139105155759769378
+    second: jefe 3-lanzallamas_lanzarbolas_44
+  - first:
+      213: 5056609431694814834
+    second: jefe 3-lanzallamas_lanzarbolas_45
+  - first:
+      213: 7084136117188622135
+    second: jefe 3-lanzallamas_lanzarbolas_46
+  - first:
+      213: -3239412799862956967
+    second: jefe 3-lanzallamas_lanzarbolas_47
+  - first:
+      213: -182270837511371663
+    second: jefe 3-lanzallamas_lanzarbolas_48
+  - first:
+      213: 6138358410782141540
+    second: jefe 3-lanzallamas_lanzarbolas_49
+  - first:
+      213: 5011968538096304613
+    second: jefe 3-lanzallamas_lanzarbolas_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15.477855
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70aaf53a8ff668418abd383460eeab8
+      internalID: -711822956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702953cf57452e345908c39188b51cdc
+      internalID: -759403665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7fd2c88c5ca9b7458c3731dee14669c
+      internalID: -1464508775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f738836aeac5dc24c94ee3358dd8fb3f
+      internalID: 1492827961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef70f6aeeae9cd49af0c9c2b0ccf94d
+      internalID: 249322131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4725d7dd72a4b634fa92ea24ac409e20
+      internalID: 1870914274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931752a071460374aa7e3a23718f63bd
+      internalID: -2102300937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9545921c7946c9d419d1383d36d03a27
+      internalID: 475121500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a9b83c1c8e8ba944bc10757b1f0ca56
+      internalID: 2023771998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6630f87a33fa047479201f46be43a40b
+      internalID: 302477949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81bc5a600172acc40a96f33bb0abc5d9
+      internalID: 2098711171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe1f21cd25d3f948b4129a7a89cecf0
+      internalID: 300831937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca1738df1042d1049b34751e619d0ce5
+      internalID: -876461514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c426d40bcf09f4c9d665f2f853b42f
+      internalID: -386224859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01416c14ef6f73445a27d0eea02e87e6
+      internalID: 101086685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31cdf0d015be8d243818c813fe66c8e1
+      internalID: 298581222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c051e7ee44772f4468aad7a92408534c
+      internalID: 1642109732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b9ee67c429dbc439698cb05ee8a2da
+      internalID: -1106938188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a3dc24529daf94a90e530d30b3a492
+      internalID: -1017661522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357fdb77d3ea5e343a2f003daee5e5d1
+      internalID: -319347641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3f9a2b2c45299d4f85db2ba6f2e5e00
+      internalID: -2144905138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc269e62bb6b812419b5fde28843c427
+      internalID: 1694623737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df035935a3f9ad14cb7242a83a86eec8
+      internalID: -2070226212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092cacac1301b9745ab262ef1feacf52
+      internalID: -1889593127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_LanzarBolas_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44726562, y: 0.19140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18352564803d9549812b9b55e08d7e7
+      internalID: 344158453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27037844e89222941b81fb741ffebe17
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lanzallamas_LanzarBolas_00: -711822956
+      Lanzallamas_LanzarBolas_01: -759403665
+      Lanzallamas_LanzarBolas_02: -1464508775
+      Lanzallamas_LanzarBolas_03: 1492827961
+      Lanzallamas_LanzarBolas_04: 249322131
+      Lanzallamas_LanzarBolas_05: 1870914274
+      Lanzallamas_LanzarBolas_06: -2102300937
+      Lanzallamas_LanzarBolas_07: 475121500
+      Lanzallamas_LanzarBolas_08: 2023771998
+      Lanzallamas_LanzarBolas_09: 302477949
+      Lanzallamas_LanzarBolas_10: 2098711171
+      Lanzallamas_LanzarBolas_11: 300831937
+      Lanzallamas_LanzarBolas_12: -876461514
+      Lanzallamas_LanzarBolas_13: -386224859
+      Lanzallamas_LanzarBolas_14: 101086685
+      Lanzallamas_LanzarBolas_15: 298581222
+      Lanzallamas_LanzarBolas_16: 1642109732
+      Lanzallamas_LanzarBolas_17: -1106938188
+      Lanzallamas_LanzarBolas_18: -1017661522
+      Lanzallamas_LanzarBolas_19: -319347641
+      Lanzallamas_LanzarBolas_20: -2144905138
+      Lanzallamas_LanzarBolas_21: 1694623737
+      Lanzallamas_LanzarBolas_22: -2070226212
+      Lanzallamas_LanzarBolas_23: -1889593127
+      Lanzallamas_LanzarBolas_24: 344158453
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

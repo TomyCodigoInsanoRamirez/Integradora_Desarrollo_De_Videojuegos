@@ -1,0 +1,893 @@
+fileFormatVersion: 2
+guid: 3e21ab41024651f43bce43ff1ff1a562
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4105113848238042059
+    second: jefe 3-lanzallamas_muerte-v1_0
+  - first:
+      213: -120084046222083444
+    second: jefe 3-lanzallamas_muerte-v1_1
+  - first:
+      213: 3129843742121986720
+    second: jefe 3-lanzallamas_muerte-v1_2
+  - first:
+      213: 1579439889909617988
+    second: jefe 3-lanzallamas_muerte-v1_3
+  - first:
+      213: 121527635503757793
+    second: jefe 3-lanzallamas_muerte-v1_4
+  - first:
+      213: -4819044171266973518
+    second: jefe 3-lanzallamas_muerte-v1_5
+  - first:
+      213: -1433041549304412641
+    second: jefe 3-lanzallamas_muerte-v1_6
+  - first:
+      213: -5602104129918775687
+    second: jefe 3-lanzallamas_muerte-v1_7
+  - first:
+      213: -6370603668020603470
+    second: jefe 3-lanzallamas_muerte-v1_8
+  - first:
+      213: 8187328828777985734
+    second: jefe 3-lanzallamas_muerte-v1_9
+  - first:
+      213: 1465072217063806869
+    second: jefe 3-lanzallamas_muerte-v1_10
+  - first:
+      213: 4072797275431470844
+    second: jefe 3-lanzallamas_muerte-v1_11
+  - first:
+      213: 8402760481028130455
+    second: jefe 3-lanzallamas_muerte-v1_12
+  - first:
+      213: -2839640939045452545
+    second: jefe 3-lanzallamas_muerte-v1_13
+  - first:
+      213: 7767469549927243640
+    second: jefe 3-lanzallamas_muerte-v1_14
+  - first:
+      213: -8897934752139980167
+    second: jefe 3-lanzallamas_muerte-v1_15
+  - first:
+      213: 3889521348766493590
+    second: jefe 3-lanzallamas_muerte-v1_16
+  - first:
+      213: 8500003278029826468
+    second: jefe 3-lanzallamas_muerte-v1_17
+  - first:
+      213: 7131966648553668052
+    second: jefe 3-lanzallamas_muerte-v1_18
+  - first:
+      213: 5821465537476102842
+    second: jefe 3-lanzallamas_muerte-v1_19
+  - first:
+      213: 4550725229396781850
+    second: jefe 3-lanzallamas_muerte-v1_20
+  - first:
+      213: 5963785203337374597
+    second: jefe 3-lanzallamas_muerte-v1_21
+  - first:
+      213: 4783733030641940567
+    second: jefe 3-lanzallamas_muerte-v1_22
+  - first:
+      213: -8295903241246896265
+    second: jefe 3-lanzallamas_muerte-v1_23
+  - first:
+      213: -6177708632760456647
+    second: jefe 3-lanzallamas_muerte-v1_24
+  - first:
+      213: 6448944782081727136
+    second: jefe 3-lanzallamas_muerte-v1_25
+  - first:
+      213: -990880625944765188
+    second: jefe 3-lanzallamas_muerte-v1_26
+  - first:
+      213: -5764773502532707825
+    second: jefe 3-lanzallamas_muerte-v1_27
+  - first:
+      213: 9012362509275982707
+    second: jefe 3-lanzallamas_muerte-v1_28
+  - first:
+      213: -5876078273181720604
+    second: jefe 3-lanzallamas_muerte-v1_29
+  - first:
+      213: -373293315455106864
+    second: jefe 3-lanzallamas_muerte-v1_30
+  - first:
+      213: 7276366951683090585
+    second: jefe 3-lanzallamas_muerte-v1_31
+  - first:
+      213: -7304748098374616915
+    second: jefe 3-lanzallamas_muerte-v1_32
+  - first:
+      213: 2709400302204859873
+    second: jefe 3-lanzallamas_muerte-v1_33
+  - first:
+      213: 5630273599021338892
+    second: jefe 3-lanzallamas_muerte-v1_34
+  - first:
+      213: 5820821205444552955
+    second: jefe 3-lanzallamas_muerte-v1_35
+  - first:
+      213: 4653806422903845379
+    second: jefe 3-lanzallamas_muerte-v1_36
+  - first:
+      213: 6608530669848563642
+    second: jefe 3-lanzallamas_muerte-v1_37
+  - first:
+      213: -7039266479593882624
+    second: jefe 3-lanzallamas_muerte-v1_38
+  - first:
+      213: -3120519949226721255
+    second: jefe 3-lanzallamas_muerte-v1_39
+  - first:
+      213: -7715611859647583843
+    second: jefe 3-lanzallamas_muerte-v1_40
+  - first:
+      213: -5452973636295100000
+    second: jefe 3-lanzallamas_muerte-v1_41
+  - first:
+      213: 1249288455469719828
+    second: jefe 3-lanzallamas_muerte-v1_42
+  - first:
+      213: 1089162372110693415
+    second: jefe 3-lanzallamas_muerte-v1_43
+  - first:
+      213: -9054211196712231518
+    second: jefe 3-lanzallamas_muerte-v1_44
+  - first:
+      213: 4999792450218181213
+    second: jefe 3-lanzallamas_muerte-v1_45
+  - first:
+      213: -310699807534655213
+    second: jefe 3-lanzallamas_muerte-v1_46
+  - first:
+      213: -3626905161968701568
+    second: jefe 3-lanzallamas_muerte-v1_47
+  - first:
+      213: -1853587696438206905
+    second: jefe 3-lanzallamas_muerte-v1_48
+  - first:
+      213: -8926122752730516710
+    second: jefe 3-lanzallamas_muerte-v1_49
+  - first:
+      213: 731784226621392316
+    second: jefe 3-lanzallamas_muerte-v1_50
+  - first:
+      213: -7675288673562038662
+    second: jefe 3-lanzallamas_muerte-v1_51
+  - first:
+      213: 670492933749856166
+    second: jefe 3-lanzallamas_muerte-v1_52
+  - first:
+      213: 5168493773233060191
+    second: jefe 3-lanzallamas_muerte-v1_53
+  - first:
+      213: -3963477320486429556
+    second: jefe 3-lanzallamas_muerte-v1_54
+  - first:
+      213: -4643466046862062210
+    second: jefe 3-lanzallamas_muerte-v1_55
+  - first:
+      213: 8139310316602760498
+    second: jefe 3-lanzallamas_muerte-v1_56
+  - first:
+      213: 1311960587671012314
+    second: jefe 3-lanzallamas_muerte-v1_57
+  - first:
+      213: 5765812134745602008
+    second: jefe 3-lanzallamas_muerte-v1_58
+  - first:
+      213: -3668271574761579662
+    second: jefe 3-lanzallamas_muerte-v1_59
+  - first:
+      213: 1232054297886340360
+    second: jefe 3-lanzallamas_muerte-v1_60
+  - first:
+      213: -4910740447234864107
+    second: jefe 3-lanzallamas_muerte-v1_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15.201465
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08af95a88e96df54b8498d08e3f444e1
+      internalID: 1154998105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f379738614360c04fa6b8d9356567a53
+      internalID: -310216124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7f72b75384cac4d8a7680d17a72f5f
+      internalID: 1505724978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5188e96cbae7e47ac2195e6ea6bb5d
+      internalID: -1680440442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f98f18f36643da4eb9fee460cc8f01b
+      internalID: -1604598175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ccd8d6798167a84d9ad0615f19c4e2f
+      internalID: -95701649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5d1c2288ba9444b9183497eff4cb8e
+      internalID: 2018309406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e93dca117f8a24cb913fe60303c19c
+      internalID: 1746980461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e36604110ed7947a87324cab518c12
+      internalID: 1409327628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad9a0b934995964cba286eff2ba854d
+      internalID: 1421160836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23257b19ba167584b9d213c8a0ecd2ff
+      internalID: -791762892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a33e1391dbc3d4b9de071a9ee684da
+      internalID: -1024738273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ca4830f360d4743bf60251728e3255
+      internalID: -1346018670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748e2a8af744ddb45a2b73ec0b3cc618
+      internalID: -1305887027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb31285e29e99c4ab21bd80b0393c14
+      internalID: -912634586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb12353350eecc458f1b3b923e2968e
+      internalID: 980902578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4a1fb24a6b7594188b4264a1377c5e
+      internalID: -648824799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0185b1c52c6ef5428e8cf20292fdde9
+      internalID: 240276195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76df23bb2cef6e14fa277e2882c4a42f
+      internalID: 2054783658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d52e5558a2288f459d12b855e28bf05
+      internalID: -1515324122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7153fcb2e8a7b734e845b5b94ae2fcc8
+      internalID: -1179894009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e0c8b2517f4f034dab30713cf7dfe83
+      internalID: -832847156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f448a6c007ffd488cc84bc36a94d31
+      internalID: -1133223784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ddb06e31476ad34a98f75a5e3c9ddf7
+      internalID: -801731377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Muerte_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42773438, y: 0.23828125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ffaf303295fac04a9b494f9e9474f5f
+      internalID: 602254014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 482c92b7dda66a9409adb84fa700ab2e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lanzallamas_Muerte_00: 1154998105
+      Lanzallamas_Muerte_01: -310216124
+      Lanzallamas_Muerte_02: 1505724978
+      Lanzallamas_Muerte_03: -1680440442
+      Lanzallamas_Muerte_04: -1604598175
+      Lanzallamas_Muerte_05: -95701649
+      Lanzallamas_Muerte_06: 2018309406
+      Lanzallamas_Muerte_07: 1746980461
+      Lanzallamas_Muerte_08: 1409327628
+      Lanzallamas_Muerte_09: 1421160836
+      Lanzallamas_Muerte_10: -791762892
+      Lanzallamas_Muerte_11: -1024738273
+      Lanzallamas_Muerte_12: -1346018670
+      Lanzallamas_Muerte_13: -1305887027
+      Lanzallamas_Muerte_14: -912634586
+      Lanzallamas_Muerte_15: 980902578
+      Lanzallamas_Muerte_16: -648824799
+      Lanzallamas_Muerte_17: 240276195
+      Lanzallamas_Muerte_18: 2054783658
+      Lanzallamas_Muerte_19: -1515324122
+      Lanzallamas_Muerte_20: -1179894009
+      Lanzallamas_Muerte_21: -832847156
+      Lanzallamas_Muerte_22: -1133223784
+      Lanzallamas_Muerte_23: -801731377
+      Lanzallamas_Muerte_24: 602254014
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

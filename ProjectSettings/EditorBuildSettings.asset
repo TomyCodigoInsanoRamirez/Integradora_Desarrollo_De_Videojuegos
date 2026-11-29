@@ -24,6 +24,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Nivel2.unity
     guid: 08337ee674d8cae4eb6820940d104c43
   - enabled: 1
+    path: Assets/Scenes/Nivel3.unity
+    guid: e42c019b871687341a6b3aad11b85ae2
+  - enabled: 1
     path: Assets/Scenes/Pruebas/EscenaDePruebas.unity
     guid: c7b7aef3f2bdbb5428b4b45444d14508
   - enabled: 0

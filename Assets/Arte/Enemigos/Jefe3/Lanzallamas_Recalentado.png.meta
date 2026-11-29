@@ -1,0 +1,854 @@
+fileFormatVersion: 2
+guid: f6c4c658c4aa07e4ba9b6582e31448aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2417154930940548206
+    second: jefe 3-lanzallamas_recalentado_0
+  - first:
+      213: 1456078231352949846
+    second: jefe 3-lanzallamas_recalentado_1
+  - first:
+      213: 1942392969936520482
+    second: jefe 3-lanzallamas_recalentado_2
+  - first:
+      213: 2458372043230129354
+    second: jefe 3-lanzallamas_recalentado_3
+  - first:
+      213: 3341670229315042275
+    second: jefe 3-lanzallamas_recalentado_4
+  - first:
+      213: -6186777772353174558
+    second: jefe 3-lanzallamas_recalentado_5
+  - first:
+      213: 7822673833101722318
+    second: jefe 3-lanzallamas_recalentado_6
+  - first:
+      213: -6959353734331932795
+    second: jefe 3-lanzallamas_recalentado_7
+  - first:
+      213: -5448215919760483307
+    second: jefe 3-lanzallamas_recalentado_8
+  - first:
+      213: -2259080474397472520
+    second: jefe 3-lanzallamas_recalentado_9
+  - first:
+      213: 746849434629931849
+    second: jefe 3-lanzallamas_recalentado_10
+  - first:
+      213: 8951616795468494655
+    second: jefe 3-lanzallamas_recalentado_11
+  - first:
+      213: -8374799592222225382
+    second: jefe 3-lanzallamas_recalentado_12
+  - first:
+      213: -2924036710823038295
+    second: jefe 3-lanzallamas_recalentado_13
+  - first:
+      213: -8038622600036826306
+    second: jefe 3-lanzallamas_recalentado_14
+  - first:
+      213: 7084781593738178582
+    second: jefe 3-lanzallamas_recalentado_15
+  - first:
+      213: 6621369367809483620
+    second: jefe 3-lanzallamas_recalentado_16
+  - first:
+      213: 9096935793992535499
+    second: jefe 3-lanzallamas_recalentado_17
+  - first:
+      213: 3001201471954891296
+    second: jefe 3-lanzallamas_recalentado_18
+  - first:
+      213: -7935841714423017444
+    second: jefe 3-lanzallamas_recalentado_19
+  - first:
+      213: -463184320604501252
+    second: jefe 3-lanzallamas_recalentado_20
+  - first:
+      213: 3562776782795881860
+    second: jefe 3-lanzallamas_recalentado_21
+  - first:
+      213: -2654758628692686801
+    second: jefe 3-lanzallamas_recalentado_22
+  - first:
+      213: -2709639771629574088
+    second: jefe 3-lanzallamas_recalentado_23
+  - first:
+      213: 2718850236440946217
+    second: jefe 3-lanzallamas_recalentado_24
+  - first:
+      213: -9192187514799703886
+    second: jefe 3-lanzallamas_recalentado_25
+  - first:
+      213: -6791307601894247020
+    second: jefe 3-lanzallamas_recalentado_26
+  - first:
+      213: -5982051010281839440
+    second: jefe 3-lanzallamas_recalentado_27
+  - first:
+      213: -809467544471972150
+    second: jefe 3-lanzallamas_recalentado_28
+  - first:
+      213: 2132377167895201661
+    second: jefe 3-lanzallamas_recalentado_29
+  - first:
+      213: 4320505379817788026
+    second: jefe 3-lanzallamas_recalentado_30
+  - first:
+      213: -4667606859108441662
+    second: jefe 3-lanzallamas_recalentado_31
+  - first:
+      213: 5601394362564081870
+    second: jefe 3-lanzallamas_recalentado_32
+  - first:
+      213: 2589472061771407149
+    second: jefe 3-lanzallamas_recalentado_33
+  - first:
+      213: -4214631659587608242
+    second: jefe 3-lanzallamas_recalentado_34
+  - first:
+      213: 5913934526078137159
+    second: jefe 3-lanzallamas_recalentado_35
+  - first:
+      213: -1332658210724416735
+    second: jefe 3-lanzallamas_recalentado_36
+  - first:
+      213: -84270821635458322
+    second: jefe 3-lanzallamas_recalentado_37
+  - first:
+      213: 6073452989262138805
+    second: jefe 3-lanzallamas_recalentado_38
+  - first:
+      213: -5076852413839399227
+    second: jefe 3-lanzallamas_recalentado_39
+  - first:
+      213: -6194350622709377424
+    second: jefe 3-lanzallamas_recalentado_40
+  - first:
+      213: 8179171531251993340
+    second: jefe 3-lanzallamas_recalentado_41
+  - first:
+      213: -8631776921992484195
+    second: jefe 3-lanzallamas_recalentado_42
+  - first:
+      213: -2524199506336336269
+    second: jefe 3-lanzallamas_recalentado_43
+  - first:
+      213: 6265192847082250689
+    second: jefe 3-lanzallamas_recalentado_44
+  - first:
+      213: -3866987972414494294
+    second: jefe 3-lanzallamas_recalentado_45
+  - first:
+      213: -1194681124168469475
+    second: jefe 3-lanzallamas_recalentado_46
+  - first:
+      213: -5693725482426446809
+    second: jefe 3-lanzallamas_recalentado_47
+  - first:
+      213: -7689565884420264752
+    second: jefe 3-lanzallamas_recalentado_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 17.02564
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d61a593de025bfb489d83006204c439c
+      internalID: -2106443035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a67b1ab780f0c9488f3be54f3ab4340
+      internalID: -985875728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106dbc3f71d90f143912f53ba3dab8a5
+      internalID: 1246401783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a749a5c389f18b40b16b5461d8f0d98
+      internalID: 1931171662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4182b7a3fc1784081d4f576506045c
+      internalID: -1530940975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6175c1ee867c8f8438bc914dbebe8bbc
+      internalID: 2136224562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04fd240e59390814683d3143041423c8
+      internalID: 1183687723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fad318951dce3164999dfeac4f3f75b5
+      internalID: 1105163011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c578238155904439d9824d94309db8
+      internalID: -328660359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3be7b696dcdae41922906ed4564b3a
+      internalID: -1598288300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3fdd99f67f3e3a4fb09aa2d9e628359
+      internalID: 766103946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a3b211a6f06cbc4bb3540cb5bedd7f4
+      internalID: -673334171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6e714021fe1bd41b6107e62baae77b
+      internalID: 1326089812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93afcbd7d668597469b9d1d711b2a14d
+      internalID: 350751735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172a37f33a447304d950376d71216c38
+      internalID: 332627272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57ee488b3899bf46a7137ef46694b13
+      internalID: 694729933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee093774f8445d4a9daaa9a1eb7e646
+      internalID: 981483401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a66a529eb954a438d1898befaf2a20
+      internalID: 400925126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02057c458e93354b878fda41efe1440
+      internalID: 419344141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23aafe1b29cad714c93c681fb928278c
+      internalID: -866024497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390859aad4bf65c42981f00da7108644
+      internalID: 949754394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654af7ff0f399aa4cb58d255a8dd5901
+      internalID: 504675304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04aaa1d73db5d63428ef2cb4a03abe41
+      internalID: 292619131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0922d6807859fff4c9d994749097345d
+      internalID: -1425466878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_Recalentado_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.4609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90eb34e642e8597499d3d5ffdeffb361
+      internalID: 1696977753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 278e1b689b5aef1498c3a2271d1b1f9a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lanzallamas_Recalentado_00: -2106443035
+      Lanzallamas_Recalentado_01: -985875728
+      Lanzallamas_Recalentado_02: 1246401783
+      Lanzallamas_Recalentado_03: 1931171662
+      Lanzallamas_Recalentado_04: -1530940975
+      Lanzallamas_Recalentado_05: 2136224562
+      Lanzallamas_Recalentado_06: 1183687723
+      Lanzallamas_Recalentado_07: 1105163011
+      Lanzallamas_Recalentado_08: -328660359
+      Lanzallamas_Recalentado_09: -1598288300
+      Lanzallamas_Recalentado_10: 766103946
+      Lanzallamas_Recalentado_11: -673334171
+      Lanzallamas_Recalentado_12: 1326089812
+      Lanzallamas_Recalentado_13: 350751735
+      Lanzallamas_Recalentado_14: 332627272
+      Lanzallamas_Recalentado_15: 694729933
+      Lanzallamas_Recalentado_16: 981483401
+      Lanzallamas_Recalentado_17: 400925126
+      Lanzallamas_Recalentado_18: 419344141
+      Lanzallamas_Recalentado_19: -866024497
+      Lanzallamas_Recalentado_20: 949754394
+      Lanzallamas_Recalentado_21: 504675304
+      Lanzallamas_Recalentado_22: 292619131
+      Lanzallamas_Recalentado_23: -1425466878
+      Lanzallamas_Recalentado_24: 1696977753
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

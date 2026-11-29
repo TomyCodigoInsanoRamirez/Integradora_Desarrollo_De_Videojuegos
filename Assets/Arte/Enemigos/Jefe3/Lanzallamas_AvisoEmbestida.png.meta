@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 0cf3d59f3c12176459aa12870c4bfe93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8738957590777200889
+    second: jefe 3-lanzallamas_avisoembestida_0
+  - first:
+      213: -7404307819936277240
+    second: jefe 3-lanzallamas_avisoembestida_1
+  - first:
+      213: -5910468941684074296
+    second: jefe 3-lanzallamas_avisoembestida_2
+  - first:
+      213: 1162573877814682827
+    second: jefe 3-lanzallamas_avisoembestida_3
+  - first:
+      213: 2392730533789734049
+    second: jefe 3-lanzallamas_avisoembestida_4
+  - first:
+      213: -8753879202124704615
+    second: jefe 3-lanzallamas_avisoembestida_5
+  - first:
+      213: -5693643036496780036
+    second: jefe 3-lanzallamas_avisoembestida_6
+  - first:
+      213: -3287460305574203906
+    second: jefe 3-lanzallamas_avisoembestida_7
+  - first:
+      213: 1985653386436342892
+    second: jefe 3-lanzallamas_avisoembestida_8
+  - first:
+      213: 1631477204243182732
+    second: jefe 3-lanzallamas_avisoembestida_9
+  - first:
+      213: -1949124844243283865
+    second: jefe 3-lanzallamas_avisoembestida_10
+  - first:
+      213: -643828652858390235
+    second: jefe 3-lanzallamas_avisoembestida_11
+  - first:
+      213: -4796674833995460031
+    second: jefe 3-lanzallamas_avisoembestida_12
+  - first:
+      213: -483177441234165176
+    second: jefe 3-lanzallamas_avisoembestida_13
+  - first:
+      213: 1518410586649725697
+    second: jefe 3-lanzallamas_avisoembestida_14
+  - first:
+      213: 297391168625979422
+    second: jefe 3-lanzallamas_avisoembestida_15
+  - first:
+      213: -5903159118657442267
+    second: jefe 3-lanzallamas_avisoembestida_16
+  - first:
+      213: 4853418283354474745
+    second: jefe 3-lanzallamas_avisoembestida_17
+  - first:
+      213: -1965255423296049136
+    second: jefe 3-lanzallamas_avisoembestida_18
+  - first:
+      213: 895024236866501606
+    second: jefe 3-lanzallamas_avisoembestida_19
+  - first:
+      213: -109611437060405511
+    second: jefe 3-lanzallamas_avisoembestida_20
+  - first:
+      213: 7694888665401080559
+    second: jefe 3-lanzallamas_avisoembestida_21
+  - first:
+      213: 7795687033006339081
+    second: jefe 3-lanzallamas_avisoembestida_22
+  - first:
+      213: 4350253147753263597
+    second: jefe 3-lanzallamas_avisoembestida_23
+  - first:
+      213: -3963461142010857700
+    second: jefe 3-lanzallamas_avisoembestida_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 14.804905
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42b9f2a9c88d38f46bb2fcf796b3d195
+      internalID: -116511969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc01c49b17e30b4f87c8a56d80f1a0a
+      internalID: -772915886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b788eefd496d2e48b4e26b231051696
+      internalID: 724161670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24b9f1478e62684b9e68385c81bee83
+      internalID: 1828703567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8a05a0d416ae64eb50ea57aa0fcf96
+      internalID: -146224410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390afa97950a261458cd71949af88931
+      internalID: 2133354270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaef0c4d3779018409392841b457d87c
+      internalID: -109015326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea82fe7244469d4ab00148f949bd6eb
+      internalID: 1243585609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e8a96954a75f2843b1b4ea142cb63d5
+      internalID: -1412811819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2863e74a98eb59f4d883a827b40d54fa
+      internalID: 98248185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d162c8201a456647bfa7f14d3c46dcd
+      internalID: 1260527566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83aa9bf1bcdb24d4bbd770e3d2d0fa3c
+      internalID: -477639055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1217b037c03f644a3a88e4039dab86
+      internalID: 792914340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7c14f010c8b4c4ca18dfc9760f6f49
+      internalID: 319302127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1508d8fdc9fc54d9dd03b8e275f9de
+      internalID: 1519431561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0716d7bcafd13e84a9f029c5b5b544e4
+      internalID: 1592965411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a4445477db61c4c89e85380fcb90e1
+      internalID: 2139892237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48bbf804b22d7340a246972860ea9d2
+      internalID: -1164018258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef286d939a5b0d946a0714dc8c707c7b
+      internalID: 828606121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bece373ab255f634a821018931af9d28
+      internalID: -252206091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f72dde57f90cc40b62144d7b009777
+      internalID: -190445244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf449de490f2a54191b63cc2d973789
+      internalID: -1049936867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e25cb7d8261de45a20392801bcebdc
+      internalID: 344604757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fa6c9ee679b4e49a906e06eb6634bc
+      internalID: -2034241646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lanzallamas_AvisoEmbestida_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.42382812, y: 0.21484375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c3b02c8935af147beab1f472c6a22e
+      internalID: -982152432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 86bcc04dd1cdb114e8ed87bee352ac21
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lanzallamas_AvisoEmbestida_00: -116511969
+      Lanzallamas_AvisoEmbestida_01: -772915886
+      Lanzallamas_AvisoEmbestida_02: 724161670
+      Lanzallamas_AvisoEmbestida_03: 1828703567
+      Lanzallamas_AvisoEmbestida_04: -146224410
+      Lanzallamas_AvisoEmbestida_05: 2133354270
+      Lanzallamas_AvisoEmbestida_06: -109015326
+      Lanzallamas_AvisoEmbestida_07: 1243585609
+      Lanzallamas_AvisoEmbestida_08: -1412811819
+      Lanzallamas_AvisoEmbestida_09: 98248185
+      Lanzallamas_AvisoEmbestida_10: 1260527566
+      Lanzallamas_AvisoEmbestida_11: -477639055
+      Lanzallamas_AvisoEmbestida_12: 792914340
+      Lanzallamas_AvisoEmbestida_13: 319302127
+      Lanzallamas_AvisoEmbestida_14: 1519431561
+      Lanzallamas_AvisoEmbestida_15: 1592965411
+      Lanzallamas_AvisoEmbestida_16: 2139892237
+      Lanzallamas_AvisoEmbestida_17: -1164018258
+      Lanzallamas_AvisoEmbestida_18: 828606121
+      Lanzallamas_AvisoEmbestida_19: -252206091
+      Lanzallamas_AvisoEmbestida_20: -190445244
+      Lanzallamas_AvisoEmbestida_21: -1049936867
+      Lanzallamas_AvisoEmbestida_22: 344604757
+      Lanzallamas_AvisoEmbestida_23: -2034241646
+      Lanzallamas_AvisoEmbestida_24: -982152432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
