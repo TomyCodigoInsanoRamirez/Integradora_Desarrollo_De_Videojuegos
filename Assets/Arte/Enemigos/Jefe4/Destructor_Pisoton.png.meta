@@ -1,0 +1,935 @@
+fileFormatVersion: 2
+guid: e5b62cc83d5d55c4bafd2ae02a76685a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6402259923907967246
+    second: Jefe4-destructor_pisoton_0
+  - first:
+      213: 8807884240764617112
+    second: Jefe4-destructor_pisoton_1
+  - first:
+      213: -2001243772756564079
+    second: Jefe4-destructor_pisoton_2
+  - first:
+      213: -8437548113326586899
+    second: Jefe4-destructor_pisoton_3
+  - first:
+      213: -8280975704082200595
+    second: Jefe4-destructor_pisoton_4
+  - first:
+      213: 2761973058623187278
+    second: Jefe4-destructor_pisoton_5
+  - first:
+      213: 5598348481266497040
+    second: Jefe4-destructor_pisoton_6
+  - first:
+      213: -1561321009840124443
+    second: Jefe4-destructor_pisoton_7
+  - first:
+      213: -5302948945199491
+    second: Jefe4-destructor_pisoton_8
+  - first:
+      213: -760805475023510760
+    second: Jefe4-destructor_pisoton_9
+  - first:
+      213: -1906343245639535674
+    second: Jefe4-destructor_pisoton_10
+  - first:
+      213: 1673448442677584332
+    second: Jefe4-destructor_pisoton_11
+  - first:
+      213: -985129376179546540
+    second: Jefe4-destructor_pisoton_12
+  - first:
+      213: -7450971663094046880
+    second: Jefe4-destructor_pisoton_13
+  - first:
+      213: 2685552017838372561
+    second: Jefe4-destructor_pisoton_14
+  - first:
+      213: 8686705236866033728
+    second: Jefe4-destructor_pisoton_15
+  - first:
+      213: -5633416350232870934
+    second: Jefe4-destructor_pisoton_16
+  - first:
+      213: 6936704239821706795
+    second: Jefe4-destructor_pisoton_17
+  - first:
+      213: 3971337855476349210
+    second: Jefe4-destructor_pisoton_18
+  - first:
+      213: 664302343424386805
+    second: Jefe4-destructor_pisoton_19
+  - first:
+      213: 2536892184615135308
+    second: Jefe4-destructor_pisoton_20
+  - first:
+      213: 5242085620335750518
+    second: Jefe4-destructor_pisoton_21
+  - first:
+      213: -8614682641466842184
+    second: Jefe4-destructor_pisoton_22
+  - first:
+      213: -928106399032274764
+    second: Jefe4-destructor_pisoton_23
+  - first:
+      213: 9155273278383479916
+    second: Jefe4-destructor_pisoton_24
+  - first:
+      213: 4596367338304254474
+    second: Jefe4-destructor_pisoton_25
+  - first:
+      213: -3609226345919735082
+    second: Jefe4-destructor_pisoton_26
+  - first:
+      213: 3487202380167400552
+    second: Jefe4-destructor_pisoton_27
+  - first:
+      213: -6280939363346464266
+    second: Jefe4-destructor_pisoton_28
+  - first:
+      213: 3580579133933400515
+    second: Jefe4-destructor_pisoton_29
+  - first:
+      213: 534903982309990819
+    second: Jefe4-destructor_pisoton_30
+  - first:
+      213: 4854080157480609063
+    second: Jefe4-destructor_pisoton_31
+  - first:
+      213: 6014938416872999488
+    second: Jefe4-destructor_pisoton_32
+  - first:
+      213: 6597608794552388784
+    second: Jefe4-destructor_pisoton_33
+  - first:
+      213: -2529354578274805700
+    second: Jefe4-destructor_pisoton_34
+  - first:
+      213: -41351326077849977
+    second: Jefe4-destructor_pisoton_35
+  - first:
+      213: -1476580636200819611
+    second: Jefe4-destructor_pisoton_36
+  - first:
+      213: 835845735775337499
+    second: Jefe4-destructor_pisoton_37
+  - first:
+      213: 7694831475916956801
+    second: Jefe4-destructor_pisoton_38
+  - first:
+      213: 4699950238285485887
+    second: Jefe4-destructor_pisoton_39
+  - first:
+      213: -8776142048154683190
+    second: Jefe4-destructor_pisoton_40
+  - first:
+      213: -6111643170143295669
+    second: Jefe4-destructor_pisoton_41
+  - first:
+      213: 4727348756074232946
+    second: Jefe4-destructor_pisoton_42
+  - first:
+      213: 7301027585572978700
+    second: Jefe4-destructor_pisoton_43
+  - first:
+      213: 5880278793069819749
+    second: Jefe4-destructor_pisoton_44
+  - first:
+      213: -2387995079080346823
+    second: Jefe4-destructor_pisoton_45
+  - first:
+      213: -554025866636952677
+    second: Jefe4-destructor_pisoton_46
+  - first:
+      213: -7459815821047173215
+    second: Jefe4-destructor_pisoton_47
+  - first:
+      213: 5442843428938095039
+    second: Jefe4-destructor_pisoton_48
+  - first:
+      213: 5327371989069423608
+    second: Jefe4-destructor_pisoton_49
+  - first:
+      213: 7112817676038368405
+    second: Jefe4-destructor_pisoton_50
+  - first:
+      213: -7014017528493741448
+    second: Jefe4-destructor_pisoton_51
+  - first:
+      213: -1647848719722118705
+    second: Jefe4-destructor_pisoton_52
+  - first:
+      213: 3038925844115208179
+    second: Jefe4-destructor_pisoton_53
+  - first:
+      213: -3993521399448678569
+    second: Jefe4-destructor_pisoton_54
+  - first:
+      213: 5442714943009125776
+    second: Jefe4-destructor_pisoton_55
+  - first:
+      213: 1822311108918927275
+    second: Jefe4-destructor_pisoton_56
+  - first:
+      213: -7989920461605289781
+    second: Jefe4-destructor_pisoton_57
+  - first:
+      213: 8257251853088172633
+    second: Jefe4-destructor_pisoton_58
+  - first:
+      213: 8416624003027177527
+    second: Jefe4-destructor_pisoton_59
+  - first:
+      213: 8036195388434219210
+    second: Jefe4-destructor_pisoton_60
+  - first:
+      213: 1105055241126918333
+    second: Jefe4-destructor_pisoton_61
+  - first:
+      213: -3477278318418264821
+    second: Jefe4-destructor_pisoton_62
+  - first:
+      213: 2457234994510209288
+    second: Jefe4-destructor_pisoton_63
+  - first:
+      213: 6178747619698702058
+    second: Jefe4-destructor_pisoton_64
+  - first:
+      213: -972019063775010779
+    second: Jefe4-destructor_pisoton_65
+  - first:
+      213: 4841381012337325564
+    second: Jefe4-destructor_pisoton_66
+  - first:
+      213: -4214984178201204318
+    second: Jefe4-destructor_pisoton_67
+  - first:
+      213: 1097030062682414054
+    second: Jefe4-destructor_pisoton_68
+  - first:
+      213: 301791883551746894
+    second: Jefe4-destructor_pisoton_69
+  - first:
+      213: 8192023089841592575
+    second: Jefe4-destructor_pisoton_70
+  - first:
+      213: -4484497096681985325
+    second: Jefe4-destructor_pisoton_71
+  - first:
+      213: 7057044871514985368
+    second: Jefe4-destructor_pisoton_72
+  - first:
+      213: -5596778914399888176
+    second: Jefe4-destructor_pisoton_73
+  - first:
+      213: 6318241423249415930
+    second: Jefe4-destructor_pisoton_74
+  - first:
+      213: 3046402743115233813
+    second: Jefe4-destructor_pisoton_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 17.092947
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Destructor_Pisoton_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06cd2ec9c800cdf4f99433f149dcf438
+      internalID: -922911853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630e738ab4007be42b12599c8128a01d
+      internalID: 1178008831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08050dc5a62c2347b19b2abea299106
+      internalID: 405679211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c484b5c3d3ef74880a86bc8bcd2ed5
+      internalID: -476481197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1feeaaa8549bd4843a0b8afcb0a2fdb4
+      internalID: 1714677620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f19161435b5afe64ea8f6c53e9469896
+      internalID: 1480923742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ed7a52b2082914395b58aa6b3d6667
+      internalID: -1876739900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b767128a4b9473a46b5dda1f6a21d601
+      internalID: -2084988093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70cc670c6885bf14e882b747f3e7a178
+      internalID: 1741578228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ddb5a73a079e44daadb50011380bd5
+      internalID: 1610903690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68951ad8a0c0424f96fa184f05a735b
+      internalID: 768014469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3fea625a0daf047a6875484fb41b5a
+      internalID: -1390306089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9d2d33ba523494c8f4448af658d164
+      internalID: 1968381167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9f5c4022386504a96c53ca8919c926
+      internalID: 1862221236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc806d458e8a4ba44b610ab936b1adb0
+      internalID: 1270803964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672e743949d106e40ac9ec80df82139b
+      internalID: -404373209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d4d3e95aba06541adfeda9350506dd
+      internalID: 376969921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae302ebe08f31cb48a70ae80bbba4a09
+      internalID: -1695167855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96072d1ac4169bc44bc3c9cc86178c25
+      internalID: -187876139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3658ee3bcad64fd46a8a006d28b66c08
+      internalID: 1245545847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8748f607ad350ca43aa50f75dc07b763
+      internalID: 600915560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dea02155ee70fa34b90a07828b99f474
+      internalID: 1704448792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a065a17557f3b84a9a329d8ab702c1a
+      internalID: -1024010223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce17f80319d5c8549945c754178dac40
+      internalID: 660137761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destructor_Pisoton_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49609375, y: 0.17578125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65fb96e65618be409302c0ad046f142
+      internalID: -2139357923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 87673e0190ed231439d3e112254e858e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Destructor_Pisoton_00: -922911853
+      Destructor_Pisoton_01: 1178008831
+      Destructor_Pisoton_02: 405679211
+      Destructor_Pisoton_03: -476481197
+      Destructor_Pisoton_04: 1714677620
+      Destructor_Pisoton_05: 1480923742
+      Destructor_Pisoton_06: -1876739900
+      Destructor_Pisoton_07: -2084988093
+      Destructor_Pisoton_08: 1741578228
+      Destructor_Pisoton_09: 1610903690
+      Destructor_Pisoton_10: 768014469
+      Destructor_Pisoton_11: -1390306089
+      Destructor_Pisoton_12: 1968381167
+      Destructor_Pisoton_13: 1862221236
+      Destructor_Pisoton_14: 1270803964
+      Destructor_Pisoton_15: -404373209
+      Destructor_Pisoton_16: 376969921
+      Destructor_Pisoton_17: -1695167855
+      Destructor_Pisoton_18: -187876139
+      Destructor_Pisoton_19: 1245545847
+      Destructor_Pisoton_20: 600915560
+      Destructor_Pisoton_21: 1704448792
+      Destructor_Pisoton_22: -1024010223
+      Destructor_Pisoton_23: 660137761
+      Destructor_Pisoton_24: -2139357923
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

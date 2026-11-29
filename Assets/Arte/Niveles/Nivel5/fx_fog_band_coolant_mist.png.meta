@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 12669792126819941a4b98a05aa2e1c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8536822864663180610
+    second: fx_fog_band_coolant_mist_0
+  - first:
+      213: -8636192037102667969
+    second: fx_fog_band_coolant_mist_1
+  - first:
+      213: 8835919577576132273
+    second: fx_fog_band_coolant_mist_2
+  - first:
+      213: -3923064036339510635
+    second: fx_fog_band_coolant_mist_3
+  - first:
+      213: -7498063766900184514
+    second: fx_fog_band_coolant_mist_4
+  - first:
+      213: 8860588671184968219
+    second: fx_fog_band_coolant_mist_5
+  - first:
+      213: 6537537057847932436
+    second: fx_fog_band_coolant_mist_6
+  - first:
+      213: 2737099106368548546
+    second: fx_fog_band_coolant_mist_7
+  - first:
+      213: -4410288134644917331
+    second: fx_fog_band_coolant_mist_8
+  - first:
+      213: 1616125554653330823
+    second: fx_fog_band_coolant_mist_9
+  - first:
+      213: -2031435128476285880
+    second: fx_fog_band_coolant_mist_10
+  - first:
+      213: -6217076522202093648
+    second: fx_fog_band_coolant_mist_11
+  - first:
+      213: 46902565855563499
+    second: fx_fog_band_coolant_mist_12
+  - first:
+      213: 7087999972249403528
+    second: fx_fog_band_coolant_mist_13
+  - first:
+      213: -4295724925148814326
+    second: fx_fog_band_coolant_mist_14
+  - first:
+      213: 5322454558541511766
+    second: fx_fog_band_coolant_mist_15
+  - first:
+      213: 7935188046986097281
+    second: fx_fog_band_coolant_mist_16
+  - first:
+      213: 6045692555736568055
+    second: fx_fog_band_coolant_mist_17
+  - first:
+      213: 3023170153280506561
+    second: fx_fog_band_coolant_mist_18
+  - first:
+      213: 8327319532524950197
+    second: fx_fog_band_coolant_mist_19
+  - first:
+      213: 6675777532886632236
+    second: fx_fog_band_coolant_mist_20
+  - first:
+      213: 8895141806833895612
+    second: fx_fog_band_coolant_mist_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_0
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 521
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba8159a5dc178980800000000000000
+      internalID: -8536822864663180610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 467
+        width: 96
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3730784915162880800000000000000
+      internalID: -8636192037102667969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_2
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 472
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be48558a0e7f9a70800000000000000
+      internalID: 8835919577576132273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_3
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 483
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5929fd25b0a7e89c0800000000000000
+      internalID: -3923064036339510635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_4
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 489
+        width: 68
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aefaefab681f790800000000000000
+      internalID: -7498063766900184514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_5
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 483
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a94d6737227fa70800000000000000
+      internalID: 8860588671184968219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_6
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 488
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4167af6115ff9ba50800000000000000
+      internalID: 6537537057847932436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_7
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 498
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee22ea2212cf520800000000000000
+      internalID: 2737099106368548546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_8
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 475
+        width: 89
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab9e59ee428bc2c0800000000000000
+      internalID: -4410288134644917331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_9
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 467
+        width: 90
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dfa8d11a1ad6610800000000000000
+      internalID: 1616125554653330823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 492
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844cbee7384eec3e0800000000000000
+      internalID: -2031435128476285880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_11
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 488
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b729b0b7d188b9a0800000000000000
+      internalID: -6217076522202093648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_12
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 491
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee00e892a1a6a000800000000000000
+      internalID: 46902565855563499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_13
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 480
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88087e1cb62ad5260800000000000000
+      internalID: 7087999972249403528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_14
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 488
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04a6b7b0f48264c0800000000000000
+      internalID: -4295724925148814326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_15
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 451
+        width: 92
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c760fa8382dd940800000000000000
+      internalID: 5322454558541511766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 1920
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182388e7c737f1e60800000000000000
+      internalID: 7935188046986097281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_17
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 451
+        width: 97
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0d6e5195d96e350800000000000000
+      internalID: 6045692555736568055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_18
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 143
+        width: 81
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca09d9ac3574f920800000000000000
+      internalID: 3023170153280506561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_19
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 135
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2525baef4909370800000000000000
+      internalID: 8327319532524950197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_20
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 131
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27cd3fdb4025ac50800000000000000
+      internalID: 6675777532886632236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_coolant_mist_21
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 118
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb88f074854e17b70800000000000000
+      internalID: 8895141806833895612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_fog_band_coolant_mist_0: -8536822864663180610
+      fx_fog_band_coolant_mist_1: -8636192037102667969
+      fx_fog_band_coolant_mist_10: -2031435128476285880
+      fx_fog_band_coolant_mist_11: -6217076522202093648
+      fx_fog_band_coolant_mist_12: 46902565855563499
+      fx_fog_band_coolant_mist_13: 7087999972249403528
+      fx_fog_band_coolant_mist_14: -4295724925148814326
+      fx_fog_band_coolant_mist_15: 5322454558541511766
+      fx_fog_band_coolant_mist_16: 7935188046986097281
+      fx_fog_band_coolant_mist_17: 6045692555736568055
+      fx_fog_band_coolant_mist_18: 3023170153280506561
+      fx_fog_band_coolant_mist_19: 8327319532524950197
+      fx_fog_band_coolant_mist_2: 8835919577576132273
+      fx_fog_band_coolant_mist_20: 6675777532886632236
+      fx_fog_band_coolant_mist_21: 8895141806833895612
+      fx_fog_band_coolant_mist_3: -3923064036339510635
+      fx_fog_band_coolant_mist_4: -7498063766900184514
+      fx_fog_band_coolant_mist_5: 8860588671184968219
+      fx_fog_band_coolant_mist_6: 6537537057847932436
+      fx_fog_band_coolant_mist_7: 2737099106368548546
+      fx_fog_band_coolant_mist_8: -4410288134644917331
+      fx_fog_band_coolant_mist_9: 1616125554653330823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

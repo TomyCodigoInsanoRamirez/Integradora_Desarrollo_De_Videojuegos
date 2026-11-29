@@ -1,0 +1,1406 @@
+fileFormatVersion: 2
+guid: 235939273eaf6b640b039d8ec0e69c94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3036198871394715204
+    second: fx_fog_band_smoke_steam_0
+  - first:
+      213: -6736599867846382402
+    second: fx_fog_band_smoke_steam_1
+  - first:
+      213: 1672899337343814685
+    second: fx_fog_band_smoke_steam_2
+  - first:
+      213: -8889800047517155251
+    second: fx_fog_band_smoke_steam_3
+  - first:
+      213: 6931022944638807227
+    second: fx_fog_band_smoke_steam_4
+  - first:
+      213: -7156402072279682537
+    second: fx_fog_band_smoke_steam_5
+  - first:
+      213: -7283353821390709774
+    second: fx_fog_band_smoke_steam_6
+  - first:
+      213: 4345734598827848937
+    second: fx_fog_band_smoke_steam_7
+  - first:
+      213: 189699531521475160
+    second: fx_fog_band_smoke_steam_8
+  - first:
+      213: -7573535404056826606
+    second: fx_fog_band_smoke_steam_9
+  - first:
+      213: 1897791703177661215
+    second: fx_fog_band_smoke_steam_10
+  - first:
+      213: -8926079165457580535
+    second: fx_fog_band_smoke_steam_11
+  - first:
+      213: -6065754710999883300
+    second: fx_fog_band_smoke_steam_12
+  - first:
+      213: 3581186122596080821
+    second: fx_fog_band_smoke_steam_13
+  - first:
+      213: 4369270782897109637
+    second: fx_fog_band_smoke_steam_14
+  - first:
+      213: 5607494176082508717
+    second: fx_fog_band_smoke_steam_15
+  - first:
+      213: 3898901312718477316
+    second: fx_fog_band_smoke_steam_16
+  - first:
+      213: -4494974312577082284
+    second: fx_fog_band_smoke_steam_17
+  - first:
+      213: 4066935281106494977
+    second: fx_fog_band_smoke_steam_18
+  - first:
+      213: 6869400791636417399
+    second: fx_fog_band_smoke_steam_19
+  - first:
+      213: 4252821887132778209
+    second: fx_fog_band_smoke_steam_20
+  - first:
+      213: 4649446683422826351
+    second: fx_fog_band_smoke_steam_21
+  - first:
+      213: 2826998923714923253
+    second: fx_fog_band_smoke_steam_22
+  - first:
+      213: -6936675884086443210
+    second: fx_fog_band_smoke_steam_23
+  - first:
+      213: 8280198436177088533
+    second: fx_fog_band_smoke_steam_24
+  - first:
+      213: -5646624192930009237
+    second: fx_fog_band_smoke_steam_25
+  - first:
+      213: 1492499374320900409
+    second: fx_fog_band_smoke_steam_26
+  - first:
+      213: 5565532624044729742
+    second: fx_fog_band_smoke_steam_27
+  - first:
+      213: 441002333921278835
+    second: fx_fog_band_smoke_steam_28
+  - first:
+      213: 8080868430335140648
+    second: fx_fog_band_smoke_steam_29
+  - first:
+      213: -6595685664944197768
+    second: fx_fog_band_smoke_steam_30
+  - first:
+      213: -2256144979214696648
+    second: fx_fog_band_smoke_steam_31
+  - first:
+      213: 3885988441932259532
+    second: fx_fog_band_smoke_steam_32
+  - first:
+      213: -3628396337920583299
+    second: fx_fog_band_smoke_steam_33
+  - first:
+      213: 8516002733710898967
+    second: fx_fog_band_smoke_steam_34
+  - first:
+      213: 1428653166282480863
+    second: fx_fog_band_smoke_steam_35
+  - first:
+      213: 2402341661132012096
+    second: fx_fog_band_smoke_steam_36
+  - first:
+      213: 7520674462284973754
+    second: fx_fog_band_smoke_steam_37
+  - first:
+      213: -8561908109144355461
+    second: fx_fog_band_smoke_steam_38
+  - first:
+      213: 5626096632416324858
+    second: fx_fog_band_smoke_steam_39
+  - first:
+      213: 1419373950382665074
+    second: fx_fog_band_smoke_steam_40
+  - first:
+      213: -3210133112796548080
+    second: fx_fog_band_smoke_steam_41
+  - first:
+      213: 5412708856545459684
+    second: fx_fog_band_smoke_steam_42
+  - first:
+      213: -7235417105536417640
+    second: fx_fog_band_smoke_steam_43
+  - first:
+      213: -1866371656278367460
+    second: fx_fog_band_smoke_steam_44
+  - first:
+      213: 535046318989295339
+    second: fx_fog_band_smoke_steam_45
+  - first:
+      213: -4173486426860484150
+    second: fx_fog_band_smoke_steam_46
+  - first:
+      213: 5111530035429005897
+    second: fx_fog_band_smoke_steam_47
+  - first:
+      213: -151572973313069676
+    second: fx_fog_band_smoke_steam_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_0
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 514
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4468cec79ceb22a20800000000000000
+      internalID: 3036198871394715204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_1
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 507
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebca21bbc1ac282a0800000000000000
+      internalID: -6736599867846382402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_2
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 507
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c4d5b7515573710800000000000000
+      internalID: 1672899337343814685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_3
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 507
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d404d7bf4f511a480800000000000000
+      internalID: -8889800047517155251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_4
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 507
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc274165a0ff2060800000000000000
+      internalID: 6931022944638807227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_5
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 507
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71276e34b3a5fac90800000000000000
+      internalID: -7156402072279682537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_6
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 507
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbd58ec9445cea90800000000000000
+      internalID: -7283353821390709774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_7
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 499
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4324bc7962f4c30800000000000000
+      internalID: 4345734598827848937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_8
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 497
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852456608b2f1a200800000000000000
+      internalID: 189699531521475160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_9
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 502
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d29532da565e690800000000000000
+      internalID: -7573535404056826606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_10
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 498
+        width: 51
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b8695cf7f465a10800000000000000
+      internalID: 1897791703177661215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_11
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 507
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90eb2e99a42302480800000000000000
+      internalID: -8926079165457580535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 507
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd123346a3c12dba0800000000000000
+      internalID: -6065754710999883300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_13
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 499
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcd5e7fdcde2b130800000000000000
+      internalID: 3581186122596080821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_14
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 482
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a331ea0a4c2ac30800000000000000
+      internalID: 4369270782897109637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_15
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 481
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab387d4e32d1dd40800000000000000
+      internalID: 5607494176082508717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_16
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 435
+        width: 88
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40893ee261eab1630800000000000000
+      internalID: 3898901312718477316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 1920
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c56589da4ae91c0800000000000000
+      internalID: -4494974312577082284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 157
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1062bd23718a07830800000000000000
+      internalID: 4066935281106494977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_19
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 151
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b9645df93055f50800000000000000
+      internalID: 6869400791636417399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 165
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee3e8359fe050b30800000000000000
+      internalID: 4252821887132778209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_21
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 164
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f198fef17268040800000000000000
+      internalID: 4649446683422826351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_22
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 158
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa80740b848b3720800000000000000
+      internalID: 2826998923714923253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_23
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 156
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6334207190afbbf90800000000000000
+      internalID: -6936675884086443210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 158
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510941a7b9c29e270800000000000000
+      internalID: 8280198436177088533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_25
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 141
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fa740b63923a1b0800000000000000
+      internalID: -5646624192930009237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_26
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 158
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939d3e9f54c66b410800000000000000
+      internalID: 1492499374320900409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_27
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 157
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85a8022f6ebc3d40800000000000000
+      internalID: 5565532624044729742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_28
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 150
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bfe724941ce1600800000000000000
+      internalID: 441002333921278835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_29
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 150
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8236bcae503052070800000000000000
+      internalID: 8080868430335140648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 149
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f6dda45da6774a0800000000000000
+      internalID: -6595685664944197768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_31
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 157
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f7020581090b0e0800000000000000
+      internalID: -2256144979214696648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_32
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 149
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc065aa26edcde530800000000000000
+      internalID: 3885988441932259532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_33
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 141
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d795ae531c855adc0800000000000000
+      internalID: -3628396337920583299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_34
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 150
+        width: 104
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717f719dd5bee2670800000000000000
+      internalID: 8516002733710898967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_35
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 141
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc11834c7893d310800000000000000
+      internalID: 1428653166282480863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_36
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 151
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a35ec3305d65120800000000000000
+      internalID: 2402341661132012096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_37
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 157
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab609d3c39dce5860800000000000000
+      internalID: 7520674462284973754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_38
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 150
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d0aea00fdfd2980800000000000000
+      internalID: -8561908109144355461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_39
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 141
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc423f2419e31e40800000000000000
+      internalID: 5626096632416324858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 141
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d60047611a2b310800000000000000
+      internalID: 1419373950382665074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_41
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 150
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014fa0221f05373d0800000000000000
+      internalID: -3210133112796548080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_42
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 141
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edb00bf60ecd1b40800000000000000
+      internalID: 5412708856545459684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_43
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 141
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89087b63a72a69b90800000000000000
+      internalID: -7235417105536417640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_44
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 141
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13aba8fdd05916e0800000000000000
+      internalID: -1866371656278367460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_45
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 141
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beebcb5dacddc6700800000000000000
+      internalID: 535046318989295339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_46
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 141
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac90114f43cc416c0800000000000000
+      internalID: -4173486426860484150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_47
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a5c743c7dcfe640800000000000000
+      internalID: 5111530035429005897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_fog_band_smoke_steam_48
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 150
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49def101f2185edf0800000000000000
+      internalID: -151572973313069676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_fog_band_smoke_steam_0: 3036198871394715204
+      fx_fog_band_smoke_steam_1: -6736599867846382402
+      fx_fog_band_smoke_steam_10: 1897791703177661215
+      fx_fog_band_smoke_steam_11: -8926079165457580535
+      fx_fog_band_smoke_steam_12: -6065754710999883300
+      fx_fog_band_smoke_steam_13: 3581186122596080821
+      fx_fog_band_smoke_steam_14: 4369270782897109637
+      fx_fog_band_smoke_steam_15: 5607494176082508717
+      fx_fog_band_smoke_steam_16: 3898901312718477316
+      fx_fog_band_smoke_steam_17: -4494974312577082284
+      fx_fog_band_smoke_steam_18: 4066935281106494977
+      fx_fog_band_smoke_steam_19: 6869400791636417399
+      fx_fog_band_smoke_steam_2: 1672899337343814685
+      fx_fog_band_smoke_steam_20: 4252821887132778209
+      fx_fog_band_smoke_steam_21: 4649446683422826351
+      fx_fog_band_smoke_steam_22: 2826998923714923253
+      fx_fog_band_smoke_steam_23: -6936675884086443210
+      fx_fog_band_smoke_steam_24: 8280198436177088533
+      fx_fog_band_smoke_steam_25: -5646624192930009237
+      fx_fog_band_smoke_steam_26: 1492499374320900409
+      fx_fog_band_smoke_steam_27: 5565532624044729742
+      fx_fog_band_smoke_steam_28: 441002333921278835
+      fx_fog_band_smoke_steam_29: 8080868430335140648
+      fx_fog_band_smoke_steam_3: -8889800047517155251
+      fx_fog_band_smoke_steam_30: -6595685664944197768
+      fx_fog_band_smoke_steam_31: -2256144979214696648
+      fx_fog_band_smoke_steam_32: 3885988441932259532
+      fx_fog_band_smoke_steam_33: -3628396337920583299
+      fx_fog_band_smoke_steam_34: 8516002733710898967
+      fx_fog_band_smoke_steam_35: 1428653166282480863
+      fx_fog_band_smoke_steam_36: 2402341661132012096
+      fx_fog_band_smoke_steam_37: 7520674462284973754
+      fx_fog_band_smoke_steam_38: -8561908109144355461
+      fx_fog_band_smoke_steam_39: 5626096632416324858
+      fx_fog_band_smoke_steam_4: 6931022944638807227
+      fx_fog_band_smoke_steam_40: 1419373950382665074
+      fx_fog_band_smoke_steam_41: -3210133112796548080
+      fx_fog_band_smoke_steam_42: 5412708856545459684
+      fx_fog_band_smoke_steam_43: -7235417105536417640
+      fx_fog_band_smoke_steam_44: -1866371656278367460
+      fx_fog_band_smoke_steam_45: 535046318989295339
+      fx_fog_band_smoke_steam_46: -4173486426860484150
+      fx_fog_band_smoke_steam_47: 5111530035429005897
+      fx_fog_band_smoke_steam_48: -151572973313069676
+      fx_fog_band_smoke_steam_5: -7156402072279682537
+      fx_fog_band_smoke_steam_6: -7283353821390709774
+      fx_fog_band_smoke_steam_7: 4345734598827848937
+      fx_fog_band_smoke_steam_8: 189699531521475160
+      fx_fog_band_smoke_steam_9: -7573535404056826606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
