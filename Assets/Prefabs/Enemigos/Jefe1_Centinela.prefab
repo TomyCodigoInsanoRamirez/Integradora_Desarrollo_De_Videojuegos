@@ -7298,9 +7298,9 @@ MonoBehaviour:
   humoBlindaje: {fileID: 2187633407186409775}
   prefabExplosionMuerte: {fileID: 3366434711766090710, guid: 25efe35b8cc14d643936af56a8693373, type: 3}
   sonidoDisparo: {fileID: 8300000, guid: 9421631fb6f36b842b3137e3cb9c7bff, type: 3}
-  sonidoAvisoEmbestida: {fileID: 0}
-  sonidoEmbestida: {fileID: 0}
+  sonidoAvisoEmbestida: {fileID: 8300000, guid: 0f63a211cbfab724e8d0c6219859ed18, type: 3}
+  sonidoEmbestida: {fileID: 8300000, guid: bdcd87dca70a8984198630a568b0647d, type: 3}
   sonidoChoque: {fileID: 0}
-  sonidoAturdido: {fileID: 0}
+  sonidoAturdido: {fileID: 8300000, guid: 995486c5fd93cbc4587e34c3b4823c4f, type: 3}
   sonidoAlarma: {fileID: 0}
-  sonidoMuerte: {fileID: 0}
+  sonidoMuerte: {fileID: 8300000, guid: 4b13705e810c0ee4c931b4042823db52, type: 3}

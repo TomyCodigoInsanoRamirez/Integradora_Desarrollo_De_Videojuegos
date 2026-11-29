@@ -238,7 +238,7 @@ MonoBehaviour:
   maxHealth: 150
   deathExplosionPrefab: {fileID: 3366434711766090710, guid: 25efe35b8cc14d643936af56a8693373, type: 3}
   deathExplosionScale: 0.6
-  deathSound: {fileID: 0}
+  deathSound: {fileID: 8300000, guid: d360deb2e3e551849adb84a74ef83f1d, type: 3}
   detectionRadius: 16
   playerLayer:
     serializedVersion: 2

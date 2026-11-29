@@ -5492,14 +5492,14 @@ MonoBehaviour:
   alturaAbierta: 11
   duracionCerrar: 0.35
   duracionAbrir: 1.2
-  sonidoCerrar: {fileID: 0}
-  sonidoAbrir: {fileID: 0}
+  sonidoCerrar: {fileID: 8300000, guid: f02ee02910a7b2f47ba8eb5362821885, type: 3}
+  sonidoAbrir: {fileID: 8300000, guid: 2aea09b3c20be464a9be2b75eb5c7091, type: 3}
   spritePuerta: {fileID: 270011176}
   spriteNormal: {fileID: -1458315122, guid: 8752c68d158b52b41a741522132d9266, type: 3}
   spriteChispas: {fileID: 1735738840, guid: 2639ddaf5d478454eb78b85c597b0dd9, type: 3}
   spriteAbollada: {fileID: -189547024, guid: 2dad9fc9b82166d4ab6b8083858e2310, type: 3}
   duracionChispas: 0.3
-  sonidoGolpe: {fileID: 0}
+  sonidoGolpe: {fileID: 8300000, guid: d113a35c1fcae5c4dac8d9587f9dca4e, type: 3}
 --- !u!4 &412666467
 Transform:
   m_ObjectHideFlags: 0
@@ -11075,14 +11075,14 @@ MonoBehaviour:
   alturaAbierta: 11
   duracionCerrar: 0.35
   duracionAbrir: 1.2
-  sonidoCerrar: {fileID: 0}
-  sonidoAbrir: {fileID: 0}
+  sonidoCerrar: {fileID: 8300000, guid: f02ee02910a7b2f47ba8eb5362821885, type: 3}
+  sonidoAbrir: {fileID: 8300000, guid: 2aea09b3c20be464a9be2b75eb5c7091, type: 3}
   spritePuerta: {fileID: 115439074}
   spriteNormal: {fileID: -1458315122, guid: 8752c68d158b52b41a741522132d9266, type: 3}
   spriteChispas: {fileID: 1735738840, guid: 2639ddaf5d478454eb78b85c597b0dd9, type: 3}
   spriteAbollada: {fileID: -189547024, guid: 2dad9fc9b82166d4ab6b8083858e2310, type: 3}
   duracionChispas: 0.3
-  sonidoGolpe: {fileID: 0}
+  sonidoGolpe: {fileID: 8300000, guid: d113a35c1fcae5c4dac8d9587f9dca4e, type: 3}
 --- !u!4 &803055006
 Transform:
   m_ObjectHideFlags: 0
@@ -21260,7 +21260,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 93890948}
   respawnPointDerecho: {fileID: 0}
   damage: 20
-  splashSound: {fileID: 0}
+  splashSound: {fileID: 8300000, guid: 8c1be8e05dfc9f343b376d5168105874, type: 3}
 --- !u!61 &1516236765
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -145,7 +145,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Recogible
   tipo: 0
   cantidad: 1
-  sonido: {fileID: 0}
+  sonido: {fileID: 8300000, guid: 6600ce09e22525d4ea7a4c1566336420, type: 3}
   efectoRecoger: {fileID: 3112881903359800742, guid: e3c7e0129cc9aed4ab971920feb4025a, type: 3}
   gravedad: 25
   sueloY: 0

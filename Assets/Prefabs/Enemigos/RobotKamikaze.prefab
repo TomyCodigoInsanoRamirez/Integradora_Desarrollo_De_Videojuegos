@@ -251,7 +251,7 @@ MonoBehaviour:
   explosionRadius: 2.8
   explosionDamage: 35
   contactDistance: 1.3
-  explosionSound: {fileID: 0}
-  alertSound: {fileID: 0}
+  explosionSound: {fileID: 8300000, guid: b679540aeb4f0ad4b92f90bc010d5538, type: 3}
+  alertSound: {fileID: 8300000, guid: 03e7fd6cbc923624587cf8ac873d98a2, type: 3}
   animator: {fileID: 5419092342021662393}
   spriteRenderer: {fileID: 6832647497354952360}

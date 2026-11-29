@@ -1,0 +1,243 @@
+SONIDOS QUE FALTAN EN EL JUEGO
+==============================
+
+Revisado el 28/11/2026 contra los scripts, prefabs y escenas.
+
+Hoy el juego tiene 13 efectos. Muchos campos de sonido del código están vacíos (no suena nada)
+y varios usan provisionalmente el mismo "zumbido_martillazo.mp3".
+
+Solo efectos de sonido: la música actual se usa en todo el juego, también en las peleas de jefe.
+
+Total: 45 efectos
+  - Parte A: 38 que ya tienen su lugar en el código (solo hay que hacerlos y yo los asigno)
+      A1 a A8: 35 efectos nuevos | A9: 3 que reemplazan a uno provisional
+  - Parte B: 7 opcionales que necesitan que yo agregue código para sonar
+
+------------------------------------------------------------------
+ESTADO (29/11/2026)
+------------------------------------------------------------------
+YA HECHOS Y ASIGNADOS (19): A1-01, A1-02, A1-03, A2-01, A2-05, A3-01, A3-02, A3-03,
+  J1-01, J1-02, J1-04, J1-06, J2-01, J2-03, J2-04, J2-05, J3-01, J3-02, J3-03.
+REHACER: J2-02 dron_picada (el archivo entregado era una copia de barrera_cierra).
+Todo lo demás sigue pendiente.
+
+------------------------------------------------------------------
+FORMATO DE TODOS LOS SONIDOS
+------------------------------------------------------------------
+- WAV o MP3, 44.1 kHz, mono.
+- Sin silencio al inicio: el sonido debe arrancar en el primer instante (si no, se siente retrasado).
+- Volumen parecido al de los que ya existen (Assets/Audio/Efectos/disparo.mp3 como referencia).
+- Estilo: ciencia ficción industrial, robots pesados de metal, armas mecánicas; nada caricaturesco.
+- Los que dicen LOOP deben repetirse sin corte (el final empalma con el inicio).
+- Duración: la que se indica es aproximada; más corta es mejor que más larga.
+
+Los prompts están en inglés porque las herramientas de efectos de sonido (por ejemplo, ElevenLabs
+Sound Effects) los entienden mejor. Copia desde "Prompt:" hasta el final de la línea.
+
+Dónde ponerlos: Assets/Audio/Efectos/<carpeta indicada>/ con el nombre indicado, y avísame.
+
+
+==================================================================
+PARTE A - YA TIENEN LUGAR EN EL CÓDIGO (hoy no suenan)
+==================================================================
+
+------------------------------------------------------------------
+A1. ENEMIGOS NORMALES   (carpeta: Enemigos/)
+------------------------------------------------------------------
+
+[A1-01] dron_explota.wav  (0.6 s)
+Dónde: muerte del Dron y del Robot Volador (DroneEnemy > deathSound).
+Prompt: Small flying drone destroyed in mid-air, short metallic explosion with crackling electronics and debris pieces, punchy, 0.6 seconds.
+
+[A1-02] kamikaze_alerta.wav  (0.8 s)
+Dónde: el Robot Kamikaze detecta al jugador y se lanza (KamikazeRobot > alertSound).
+Prompt: Robot alarm beep that speeds up rapidly, high-pitched electronic warning before self-destruct, 0.8 seconds.
+
+[A1-03] kamikaze_explota.wav  (1.2 s)
+Dónde: el Robot Kamikaze explota (KamikazeRobot > explosionSound).
+Prompt: Medium explosion of a small robot bomb, sharp blast with metal shrapnel and low rumble tail, 1.2 seconds.
+
+------------------------------------------------------------------
+A2. OBJETOS DEL NIVEL   (carpeta: Nivel/)
+------------------------------------------------------------------
+
+[A2-01] moneda.wav  (0.3 s)
+Dónde: recoger una moneda (Moneda.prefab > Recogible > sonido).
+Prompt: Short bright metallic coin pickup chime, futuristic, clean, 0.3 seconds.
+
+[A2-02] kit_reparacion.wav  (0.7 s)
+Dónde: recoger un kit de reparación que cura (KitReparacion.prefab > Recogible > sonido).
+Prompt: Repair kit pickup, quick mechanical ratchet click followed by a soft rising electronic heal tone, 0.7 seconds.
+
+[A2-03] barril_danado.wav  (0.4 s)
+Dónde: le pegan a un barril explosivo sin que explote (BarrilExplosivo > sonidoDanado).
+Prompt: Bullet hitting a hollow metal barrel with a short gas hiss leak, 0.4 seconds.
+
+[A2-04] barril_explota.wav  (1.5 s)
+Dónde: explota el barril (BarrilExplosivo > sonidoExplosion).
+Prompt: Big fuel barrel explosion, powerful boom with fire whoosh and falling metal debris, 1.5 seconds.
+
+[A2-05] agua_chapoteo.wav  (0.6 s)
+Dónde: caer al agua / ácido (WaterHazard > splashSound, niveles 1, 2, 4 y 5).
+Prompt: Character falling into deep water, heavy splash with bubbles, 0.6 seconds.
+
+[A2-06] trampa_electrica.wav  (0.8 s)
+Dónde: descarga de las trampas eléctricas (TrampaElectrica > sonidoDescarga, niveles 3 y 5).
+Prompt: Strong electric discharge zap, crackling high-voltage arc burst, 0.8 seconds.
+
+------------------------------------------------------------------
+A3. ARENA DE JEFES   (carpeta: Jefes/)  -  se usa en los 4 niveles con jefe
+------------------------------------------------------------------
+
+[A3-01] barrera_cierra.wav  (1.0 s)
+Dónde: las compuertas se cierran al entrar a la pelea (JefeBarrera > sonidoCerrar).
+Prompt: Heavy steel blast door slamming shut, hydraulic hiss then loud metallic clang, 1 second.
+
+[A3-02] barrera_abre.wav  (1.5 s)
+Dónde: las compuertas se abren al ganar (JefeBarrera > sonidoAbrir).
+Prompt: Heavy steel blast door opening, hydraulic hiss and grinding metal sliding upward, 1.5 seconds.
+
+[A3-03] barrera_golpe.wav  (0.5 s)
+Dónde: un jefe choca contra la compuerta (JefeBarrera > sonidoGolpe).
+Prompt: Huge robot crashing into a thick steel wall, deep metallic impact boom, 0.5 seconds.
+
+------------------------------------------------------------------
+A4. JEFE 1 - CENTINELA DE ACCESO   (carpeta: Jefes/Jefe1/)
+------------------------------------------------------------------
+
+[J1-01] centinela_aviso_embestida.wav  (0.8 s)
+Prompt: Large robot revving up its engines before charging, rising mechanical whine with servo stomp, 0.8 seconds.
+
+[J1-02] centinela_embestida.wav  (1.0 s)
+Prompt: Heavy robot charging forward at full speed, loud thundering metal footsteps and engine roar, 1 second.
+
+[J1-03] centinela_choque.wav  (0.8 s)   (hoy no tiene ninguno)
+Prompt: Giant robot crashing into a steel wall, massive metal impact with rattling armor, 0.8 seconds.
+
+[J1-04] centinela_aturdido.wav  (1.5 s, LOOP)
+Prompt: Dazed malfunctioning robot, electrical sparks crackling and a slow wobbly servo whine, seamless loop.
+
+[J1-05] centinela_alarma.wav  (1.6 s)
+Prompt: Robot rage mode activation, loud industrial alarm siren wail with mechanical roar, 1.6 seconds.
+
+[J1-06] centinela_muerte.wav  (2.0 s)
+Prompt: Large robot destroyed, chain of small explosions, power-down whine and heavy metal collapse, 2 seconds.
+
+------------------------------------------------------------------
+A5. JEFE 2 - DRON VOLADOR REFORZADO   (carpeta: Jefes/Jefe2/)
+------------------------------------------------------------------
+
+[J2-01] dron_aviso_picada.wav  (0.8 s)
+Prompt: Heavy combat drone charging up for a dive, rotors spinning faster with rising jet turbine whine, 0.8 seconds.
+
+[J2-02] dron_picada.wav  (1.0 s)
+Prompt: Heavy drone diving at high speed, jet engine roar with a descending doppler whoosh, 1 second.
+
+[J2-03] dron_impacto.wav  (0.6 s)   (hoy no tiene ninguno)
+Prompt: Heavy metal drone slamming into the ground, deep crunching impact with rattling armor, 0.6 seconds.
+
+[J2-04] dron_alarma.wav  (1.6 s)
+Prompt: Military drone rage mode, spinning siren alarm with intensified rotor buzz, 1.6 seconds.
+
+[J2-05] dron_muerte.wav  (2.0 s)
+Prompt: Large combat drone destroyed, explosions in the air, rotors sputtering and stopping, falling then crashing on metal floor, 2 seconds.
+
+------------------------------------------------------------------
+A6. JEFE 3 - ROBOT LANZALLAMAS   (carpeta: Jefes/Jefe3/)
+------------------------------------------------------------------
+
+[J3-01] lanzallamas_llamarada.wav  (2.0 s, LOOP)
+Prompt: Powerful flamethrower continuous blast, roaring jet of fire with gas pressure hiss, seamless loop.
+
+[J3-02] lanzallamas_lanzar_bola.wav  (0.5 s)
+Prompt: Mortar launching a fireball, deep thump with fiery whoosh going up, 0.5 seconds.
+
+[J3-03] lanzallamas_aviso_embestida.wav  (0.8 s)
+Prompt: Heavy robot preparing to charge, steam hiss and engine growl building up, 0.8 seconds.
+
+[J3-04] lanzallamas_embestida.wav  (1.0 s)
+Prompt: Heavy flamethrower robot charging, thundering metal stomps with sloshing fuel tank, 1 second.
+
+[J3-05] lanzallamas_alarma.wav  (1.6 s)
+Prompt: Robot rage mode, mechanical roar with flame burst and alarm siren, 1.6 seconds.
+
+[J3-06] lanzallamas_muerte.wav  (2.0 s)
+Prompt: Flamethrower robot destroyed, fuel tank bursting into a fiery explosion, metal collapse, 2 seconds.
+
+------------------------------------------------------------------
+A7. JEFE 4 - DESTRUCTOR   (carpeta: Jefes/Jefe4/)
+------------------------------------------------------------------
+
+[J4-01] destructor_lanzar.wav  (0.6 s)
+Dónde: lanza la bola de demolición y al girarla en el barrido.
+Prompt: Giant wrecking ball swung on a heavy chain, deep whoosh with rattling chain links, 0.6 seconds.
+
+[J4-02] destructor_alarma.wav  (1.6 s)
+Prompt: Giant demolition robot rage mode, deep mechanical roar with chest beating metal clangs and alarm, 1.6 seconds.
+
+[J4-03] destructor_muerte.wav  (2.5 s)
+Prompt: Giant demolition robot destroyed, power core overload explosion, heavy metal body falling to its knees, 2.5 seconds.
+
+------------------------------------------------------------------
+A8. JEFE 5 - ADO-342   (carpeta: Jefes/Jefe5/)
+------------------------------------------------------------------
+
+[J5-01] ado342_alarma.wav  (1.3 s)
+Dónde: llama a una oleada de robots.
+Prompt: Ominous AI overlord commanding its army, deep distorted electronic pulse with alarm tones, 1.3 seconds.
+
+[J5-02] ado342_expuesto.wav  (1.0 s)
+Dónde: abre su ojo (punto débil) y queda vulnerable.
+Prompt: Robotic eye opening with a rising glowing energy hum and electronic whir, 1 second.
+
+[J5-03] ado342_muerte.wav  (3.0 s)
+Prompt: Final boss android shutting down, eye cracking, electronic glitch distortion, power dying out slowly to silence, 3 seconds.
+
+------------------------------------------------------------------
+A9. PROVISIONALES QUE CONVIENE REEMPLAZAR
+------------------------------------------------------------------
+Hoy usan "zumbido_martillazo.mp3" (el golpe fallido del tubo) y se oyen todos iguales:
+
+[R-01] lanzallamas_choque.wav  (0.8 s)   -> Jefe 3 > sonidoChoque
+Prompt: Heavy robot with fuel tank crashing into a steel wall, metal impact with sloshing liquid, 0.8 seconds.
+
+[R-02] destructor_impacto_bola.wav  (0.7 s)   -> Jefe 4 > sonidoImpacto (la bola cae al piso)
+Prompt: Massive wrecking ball smashing into a concrete floor, deep boom with cracking debris, 0.7 seconds.
+
+[R-03] destructor_pisoton.wav  (0.8 s)   -> Jefe 4 > sonidoPisoton
+Prompt: Giant robot landing from a jump, earth-shaking ground pound with shockwave rumble, 0.8 seconds.
+
+(La prensa de púas del Nivel 4 también usa el zumbido; si quieres, pide uno de "prensa hidráulica".)
+
+
+==================================================================
+PARTE B - OPCIONALES (necesitan que yo agregue código para sonar)
+==================================================================
+Estos momentos hoy no tienen ningún campo de sonido. Si los generas, yo los conecto.
+
+[B-01] jugador_dano.wav  (0.3 s)  - el jugador recibe daño
+Prompt: Short hurt grunt with a metallic armor hit, 0.3 seconds.
+
+[B-02] jugador_muerte.wav  (1.2 s)  - el jugador pierde un corazón
+Prompt: Character defeated, dramatic impact followed by a descending electronic tone, 1.2 seconds.
+
+[B-03] jugador_salto.wav  (0.25 s)
+Prompt: Quick light jump whoosh with a soft boot push-off, 0.25 seconds.
+
+[B-04] robot_muerte.wav  (0.8 s)  - muerte del robot pesado normal
+Prompt: Ground robot destroyed, sparks, short explosion and metal parts falling, 0.8 seconds.
+
+[B-05] jefe_recibe_dano.wav  (0.15 s)  - golpecito al acertarle a un jefe (diferente al de enemigos)
+Prompt: Bullet hitting thick boss armor, heavy dull metallic ping, 0.15 seconds.
+
+[B-06] menu_mover.wav  (0.1 s)  y  [B-07] menu_aceptar.wav  (0.3 s)  - botones del menú
+Prompt: Futuristic UI hover tick, very short soft electronic click, 0.1 seconds.
+Prompt: Futuristic UI confirm sound, short bright electronic beep, 0.3 seconds.
+
+
+------------------------------------------------------------------
+CUANDO LOS TENGAS
+------------------------------------------------------------------
+Ponlos en Assets/Audio/Efectos/ en la carpeta indicada, con el nombre indicado (si alguno falta no
+pasa nada: ese momento sigue en silencio) y avísame. Yo los asigno a los prefabs y escenas, y
+conecto los de la Parte B que quieras.

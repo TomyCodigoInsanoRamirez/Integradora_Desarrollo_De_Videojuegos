@@ -11827,9 +11827,9 @@ MonoBehaviour:
   blindajeRoto: {fileID: 1522537450581199369}
   humoBlindaje: {fileID: 4404980704658012071}
   prefabExplosion: {fileID: 3366434711766090710, guid: 25efe35b8cc14d643936af56a8693373, type: 3}
-  sonidoLlamarada: {fileID: 0}
-  sonidoLanzarBola: {fileID: 0}
-  sonidoAvisoEmbestida: {fileID: 0}
+  sonidoLlamarada: {fileID: 8300000, guid: e0cf5111651efd6429786d83647a129d, type: 3}
+  sonidoLanzarBola: {fileID: 8300000, guid: ece6458f5cb258049b1e70ba6dc5883f, type: 3}
+  sonidoAvisoEmbestida: {fileID: 8300000, guid: 3f435070d6de7ce4aa579c3de64a8bdf, type: 3}
   sonidoEmbestida: {fileID: 0}
   sonidoChoque: {fileID: 8300000, guid: 3fd2d7d433c8b594a919099b7e595e8b, type: 3}
   sonidoAlarma: {fileID: 0}

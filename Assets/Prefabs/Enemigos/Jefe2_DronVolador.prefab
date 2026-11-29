@@ -4920,11 +4920,11 @@ MonoBehaviour:
   humoBlindaje: {fileID: 6046558869562248422}
   prefabExplosion: {fileID: 3366434711766090710, guid: 25efe35b8cc14d643936af56a8693373, type: 3}
   sonidoDisparo: {fileID: 8300000, guid: 9421631fb6f36b842b3137e3cb9c7bff, type: 3}
-  sonidoAvisoPicada: {fileID: 0}
+  sonidoAvisoPicada: {fileID: 8300000, guid: 084df3607ba20174083901a187ed3a0b, type: 3}
   sonidoPicada: {fileID: 0}
-  sonidoImpacto: {fileID: 0}
-  sonidoAlarma: {fileID: 0}
-  sonidoMuerte: {fileID: 0}
+  sonidoImpacto: {fileID: 8300000, guid: 86e68d60a2cca2f418925e1bcec6a090, type: 3}
+  sonidoAlarma: {fileID: 8300000, guid: eea155546537dc547937bb0907cf7a09, type: 3}
+  sonidoMuerte: {fileID: 8300000, guid: b76a267d459001443968fc0d59247a85, type: 3}
 --- !u!1 &5422845963001773936
 GameObject:
   m_ObjectHideFlags: 0
