@@ -8,6 +8,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: marco
+      value: 
+      objectReference: {fileID: 21300000, guid: 4f4a522a3edb1a64ab9b4f7ecc287335, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: nombre
+      value: Vixen
+      objectReference: {fileID: 0}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: b0d54dbe64685884c9785d9ea150c30a, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: a52f99919847ade4cb8b07ce99cef10b, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: c14cd69d44adf404d8ae730fc3e49c65, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[3]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 63f923a9aa5ba404b924b684c3bd253d, type: 3}
     - target: {fileID: 3722887536119042978, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
       propertyPath: m_Sprite
       value: 

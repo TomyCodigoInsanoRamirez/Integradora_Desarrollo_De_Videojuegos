@@ -8,6 +8,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: marco
+      value: 
+      objectReference: {fileID: 21300000, guid: 7f3302ed2f1cace44a465f1693a7c55e, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: nombre
+      value: Dash
+      objectReference: {fileID: 0}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 53423670ccb89db4fa5f9a09754c6451, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 27b6646e5777b3d428004ba6117fbbc1, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: f4ac6cdaa1b4a7f4fa6253471c5a0bc5, type: 3}
+    - target: {fileID: 1170681041468829664, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
+      propertyPath: 'retratosDanio.Array.data[3]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 6ddee9d3da4c24b4bb1f0a01089539d8, type: 3}
     - target: {fileID: 3722887536119042978, guid: c5fca3f3091ded0478f7b48f089964d6, type: 3}
       propertyPath: m_Sprite
       value: 

@@ -46,6 +46,7 @@ GameObject:
   - component: {fileID: 6361620250352555592}
   - component: {fileID: 9191518187744863016}
   - component: {fileID: 6905468932838652556}
+  - component: {fileID: 1170681041468829664}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -271,4 +272,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c18d38c4f9c45644ac4c4f3a55b9f40, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHealth: 100
+  maxHealth: 600
+  corazonesIniciales: 4
+  esperaReaparicion: 1.2
+  esperaReinicio: 1.5
+  invulnerabilidadAlReaparecer: 1.5
+  tiempoEnSueloParaGuardar: 0.3
+  esperaTrasDanio: 1
+--- !u!114 &1170681041468829664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6282369684547649007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4000b6927a0fb71458a4ae9dc72c0eec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PerfilHUD
+  nombre: Hank Tank
+  marco: {fileID: 21300000, guid: 2678e49bd388e8546b1df94303e6fdb6, type: 3}
+  retratosDanio:
+  - {fileID: 21300000, guid: 0c09bf0adc76b524693ea55a64e234de, type: 3}
+  - {fileID: 21300000, guid: 9cbdf854a1affa04aa948625edb5bda0, type: 3}
+  - {fileID: 21300000, guid: e1b73e252ed81ab4a8e178c8a3331ee9, type: 3}
+  - {fileID: 21300000, guid: d2b41f82288cfdd49952f72c4288af5a, type: 3}

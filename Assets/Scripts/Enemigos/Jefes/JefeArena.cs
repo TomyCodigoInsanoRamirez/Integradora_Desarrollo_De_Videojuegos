@@ -5,7 +5,7 @@ using UnityEngine;
 // entrada de la arena. Cuando el jugador entra:
 //   cierra las barreras, abre y fija la cámara a la arena, muestra la barra de vida,
 //   cambia la música y activa al jefe.
-// Si el jugador muere y reaparece en el checkpoint, todo vuelve al estado inicial.
+// Si el jugador muere y aún tiene corazones, reaparece dentro de la arena y la pelea sigue.
 // Al derrotar al jefe: suelta monedas y un kit de reparación, abre las barreras,
 // libera la cámara y muestra el fin del nivel.
 [RequireComponent(typeof(Collider2D))]
@@ -77,13 +77,11 @@ public class JefeArena : MonoBehaviour
 
     private void OnEnable()
     {
-        Checkpoint.AlReaparecer += AlReaparecerJugador;
         if (jefe != null) { jefe.Derrotado += AlDerrotarJefe; jefe.ChocoConPared += AlChocarJefe; }
     }
 
     private void OnDisable()
     {
-        Checkpoint.AlReaparecer -= AlReaparecerJugador;
         if (jefe != null) { jefe.Derrotado -= AlDerrotarJefe; jefe.ChocoConPared -= AlChocarJefe; }
     }
 
@@ -114,18 +112,6 @@ public class JefeArena : MonoBehaviour
         CambiarMusica(true);
         jefe.ConfigurarArena(limiteIzquierdo, limiteDerecho);
         jefe.Activar(jugador);
-    }
-
-    // El jugador murió en la pelea y reapareció en el checkpoint: se reinicia todo
-    private void AlReaparecerJugador()
-    {
-        if (!activa || terminada) return;
-        activa = false;
-        foreach (JefeBarrera b in barreras) if (b != null) b.AbrirAlInstante();
-        CameraFollow.LiberarArena(0.3f);
-        if (barraVida != null) barraVida.Ocultar();
-        CambiarMusica(false);
-        jefe.Reiniciar();
     }
 
     private void AlDerrotarJefe()
