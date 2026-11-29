@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8311f8063e15b9c45a818e0efeeef3a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyRobot
-  maxHealth: 30
+  maxHealth: 150
   patrolDistance: 3
   patrolSpeed: 2
   detectionRadius: 11

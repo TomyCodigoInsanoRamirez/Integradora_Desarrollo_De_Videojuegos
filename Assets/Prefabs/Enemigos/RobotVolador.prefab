@@ -212,7 +212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3284893a975a1d64aba31dd7fbbb71c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DroneEnemy
-  maxHealth: 40
+  maxHealth: 200
   deathExplosionPrefab: {fileID: 3366434711766090710, guid: 25efe35b8cc14d643936af56a8693373, type: 3}
   deathExplosionScale: 0.6
   deathSound: {fileID: 0}

@@ -7248,7 +7248,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::JefeCentinela
   nombre: Centinela de Acceso
   mirarIzquierdaAlInicio: 1
-  vidaMaxima: 150
+  vidaMaxima: 750
   multiplicadorNormal: 1
   multiplicadorAturdido: 2
   multiplicadorExplosiones: 1

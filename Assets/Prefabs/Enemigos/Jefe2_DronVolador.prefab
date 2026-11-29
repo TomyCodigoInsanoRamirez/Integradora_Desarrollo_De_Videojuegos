@@ -4837,7 +4837,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JefeDronVolador
   nombre: Dron Volador Reforzado
-  vidaMaxima: 200
+  vidaMaxima: 1000
   multiplicadorRecalentado: 2
   multiplicadorExplosiones: 1
   umbralFase2: 0.5

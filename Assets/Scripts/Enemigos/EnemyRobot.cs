@@ -23,8 +23,23 @@ public class EnemyRobot : MonoBehaviour, IDamageable
     [SerializeField] private float rafagaDuracion = 1.8f;
     [SerializeField] private float burstPause = 2f;
     [Tooltip("Al detectar al jugador espera un tiempo al azar entre estos dos valores (segundos) antes de la primera ráfaga, para que el jugador alcance a cubrirse o moverse")]
-    [SerializeField, Min(0f)] private float reaccionMinima = 1f;
-    [SerializeField, Min(0f)] private float reaccionMaxima = 2f;
+    [SerializeField, Min(0f)] private float reaccionMinima = 0.25f;
+    [SerializeField, Min(0f)] private float reaccionMaxima = 0.5f;
+
+    [Header("Embestida (con poca vida)")]
+    [Tooltip("Fracción de la vida máxima por debajo de la cual el robot empieza a embestir (0.35 = 35%)")]
+    [SerializeField, Range(0f, 1f)] private float umbralEmbestida = 0.35f;
+    [Tooltip("Segundos que se queda quieto parpadeando en rojo antes de lanzarse: es el aviso para que el jugador salte o se aparte")]
+    [SerializeField] private float avisoEmbestida = 0.45f;
+    [SerializeField] private float velocidadEmbestida = 10f;
+    [Tooltip("Segundos máximos que dura una embestida si no choca con nada")]
+    [SerializeField] private float duracionMaximaEmbestida = 1.1f;
+    [Tooltip("Segundos que queda aturdido al terminar la embestida (momento ideal para que el jugador lo remate)")]
+    [SerializeField] private float recuperacionEmbestida = 0.9f;
+    [SerializeField] private float danioEmbestida = 25f;
+    [Tooltip("Solo embiste si el jugador está más o menos a su altura; si está arriba en una plataforma, le sigue disparando")]
+    [SerializeField] private float alturaMaximaParaEmbestir = 1.5f;
+    [SerializeField] private Color colorFuria = new Color(1f, 0.55f, 0.55f);
 
     [Header("Animación")]
     [SerializeField] private Animator animator;
@@ -56,6 +71,18 @@ public class EnemyRobot : MonoBehaviour, IDamageable
     private float health;
     private Vector3 firePointLocal;
     private AudioSource audioSource;
+    private Collider2D col;
+
+    private enum Embestida { Ninguna, Aviso, Corriendo, Recuperacion }
+    private Embestida embestida = Embestida.Ninguna;
+    private float embestidaFin;
+    private int embestidaDir;
+    private bool embestidaGolpeo;
+    private Color colorBase = Color.white;
+    private readonly RaycastHit2D[] rayHits = new RaycastHit2D[8];
+    private ContactFilter2D filtroRayos = ContactFilter2D.noFilter;
+
+    private bool Furioso => health <= maxHealth * umbralEmbestida;
 
     private void Awake()
     {
@@ -72,6 +99,8 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         audioSource.spatialBlend = 0f;
         spawnPosition = transform.position;
         health = maxHealth;
+        col = GetComponent<Collider2D>();
+        if (spriteRenderer != null) colorBase = spriteRenderer.color;
     }
 
     private void Update()
@@ -84,7 +113,15 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         if (player != null && !loVeia && !bursting)
             fireCooldown = Mathf.Max(fireCooldown, Random.Range(reaccionMinima, reaccionMaxima));
 
-        if (bursting)
+        if (embestida != Embestida.Ninguna)
+        {
+            ActualizarEmbestida();
+        }
+        else if (!bursting && player != null && Furioso && PuedeEmbestir())
+        {
+            EmpezarEmbestida();
+        }
+        else if (bursting)
         {
             // Una ráfaga empezada se termina aunque el jugador salga del radio
             if (player != null) FacePlayer();
@@ -109,6 +146,140 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         }
 
         UpdateAnimator();
+        ActualizarColor();
+    }
+
+    // ---------- Embestida ----------
+
+    private bool PuedeEmbestir()
+    {
+        // Compara los pies de ambos (parte baja del collider): los pivotes no sirven porque
+        // el del robot está en su centro y el del jugador en sus pies
+        Collider2D playerCol = player.GetComponent<Collider2D>();
+        float piesJugador = playerCol != null ? playerCol.bounds.min.y : player.position.y;
+        if (Mathf.Abs(piesJugador - col.bounds.min.y) > alturaMaximaParaEmbestir) return false;
+        int dir = player.position.x < transform.position.x ? -1 : 1;
+        return HaySueloAdelante(dir) && !HayParedAdelante(dir);
+    }
+
+    private void EmpezarEmbestida()
+    {
+        embestida = Embestida.Aviso;
+        embestidaFin = Time.time + avisoEmbestida;
+        embestidaDir = player.position.x < transform.position.x ? -1 : 1;
+        embestidaGolpeo = false;
+        facingLeft = embestidaDir < 0;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        ApplyVisual(walkSpriteFacesLeftByDefault, walkVisualOffset);
+    }
+
+    private void ActualizarEmbestida()
+    {
+        switch (embestida)
+        {
+            case Embestida.Aviso:
+                // Sigue mirando al jugador mientras avisa, pero sin moverse
+                if (player != null) embestidaDir = player.position.x < transform.position.x ? -1 : 1;
+                facingLeft = embestidaDir < 0;
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                ApplyVisual(walkSpriteFacesLeftByDefault, walkVisualOffset);
+                if (Time.time >= embestidaFin)
+                {
+                    embestida = Embestida.Corriendo;
+                    embestidaFin = Time.time + duracionMaximaEmbestida;
+                }
+                break;
+
+            case Embestida.Corriendo:
+                // La dirección queda fija al lanzarse: si el jugador lo esquiva, el robot se pasa de largo
+                if (Time.time >= embestidaFin || !HaySueloAdelante(embestidaDir) || HayParedAdelante(embestidaDir))
+                {
+                    TerminarEmbestida();
+                    break;
+                }
+                rb.linearVelocity = new Vector2(embestidaDir * velocidadEmbestida, rb.linearVelocity.y);
+                ApplyVisual(walkSpriteFacesLeftByDefault, walkVisualOffset);
+                RevisarGolpeEmbestida();
+                break;
+
+            case Embestida.Recuperacion:
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                if (Time.time >= embestidaFin)
+                {
+                    embestida = Embestida.Ninguna;
+                    // Si el jugador se alejó o se subió a algo, le dispara pronto
+                    fireCooldown = Mathf.Min(fireCooldown, reaccionMaxima);
+                }
+                break;
+        }
+    }
+
+    private void TerminarEmbestida()
+    {
+        embestida = Embestida.Recuperacion;
+        embestidaFin = Time.time + recuperacionEmbestida;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+    }
+
+    private void RevisarGolpeEmbestida()
+    {
+        if (embestidaGolpeo) return;
+
+        Bounds b = col.bounds;
+        Collider2D hit = Physics2D.OverlapBox(b.center + Vector3.right * (embestidaDir * 0.2f), b.size, 0f, playerLayer);
+        if (hit == null || !hit.CompareTag("Player")) return;
+
+        PlayerHealth hp = hit.GetComponent<PlayerHealth>();
+        if (hp != null) hp.TakeDamage(danioEmbestida);
+        embestidaGolpeo = true;
+        CameraFollow.Shake(0.25f, 0.2f);
+
+        // Empuja al jugador en la dirección del golpe
+        Rigidbody2D prb = hit.attachedRigidbody;
+        if (prb != null) prb.linearVelocity = new Vector2(embestidaDir * 8f, 5f);
+
+        TerminarEmbestida();
+    }
+
+    // Evita que se tire por un barranco, al agua o al ácido
+    private bool HaySueloAdelante(int dir)
+    {
+        Bounds b = col.bounds;
+        Vector2 origen = new Vector2(b.center.x + dir * (b.extents.x + 0.3f), b.min.y + 0.1f);
+        return PrimerSolido(origen, Vector2.down, 1.2f);
+    }
+
+    private bool HayParedAdelante(int dir)
+    {
+        Bounds b = col.bounds;
+        Vector2 origen = new Vector2(b.center.x, b.center.y);
+        return PrimerSolido(origen, dir < 0 ? Vector2.left : Vector2.right, b.extents.x + 0.25f);
+    }
+
+    // Raycast que ignora triggers, al propio robot, al jugador y a otros enemigos
+    private bool PrimerSolido(Vector2 origen, Vector2 dir, float distancia)
+    {
+        int n = Physics2D.Raycast(origen, dir, filtroRayos, rayHits, distancia);
+        for (int i = 0; i < n; i++)
+        {
+            Collider2D c = rayHits[i].collider;
+            if (c.isTrigger || c.attachedRigidbody == rb || c.CompareTag("Player")) continue;
+            if (c.GetComponentInParent<IDamageable>() != null) continue;
+            return true;
+        }
+        return false;
+    }
+
+    private void ActualizarColor()
+    {
+        if (spriteRenderer == null) return;
+
+        Color c = colorBase;
+        if (embestida == Embestida.Aviso)
+            c = Mathf.Repeat(Time.time * 10f, 1f) > 0.5f ? Color.red : colorBase;
+        else if (Furioso)
+            c = colorFuria;
+        spriteRenderer.color = c;
     }
 
     private void StartBurst()
@@ -135,6 +306,14 @@ public class EnemyRobot : MonoBehaviour, IDamageable
     private void UpdateAnimator()
     {
         if (animator == null) return;
+
+        if (embestida != Embestida.Ninguna)
+        {
+            // Usa la animación de caminar: quieta en el aviso y la recuperación, acelerada al correr
+            animator.SetBool(IsShootingHash, false);
+            animator.speed = embestida == Embestida.Corriendo ? 2.2f : 0f;
+            return;
+        }
 
         bool shootingMode = bursting || player != null;
         animator.SetBool(IsShootingHash, shootingMode);
