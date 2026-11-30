@@ -1,17 +1,26 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+[RequireComponent(typeof(CanvasRenderer))]
 public sealed class MenuReflectorLayer : MaskableGraphic
 {
     public enum Layer { Beam, Wall, WallLight, Robot }
 
-    private static readonly Vector2 Origin = new Vector2(1569f, 279f);
     private static readonly Vector2 ArtSize = new Vector2(1920f, 1080f);
     private static readonly float[] BeamDistances = { 0f, 18f, 105f, 220f, 370f };
     private static readonly float[] BeamOpacity = { 0.68f, 0.53f, 0.31f, 0.14f, 0f };
     private static readonly float[] WallOffsets = { -44f, -16f, 0f, 16f, 44f };
     private static readonly float[] WallOpacity = { 0f, 0.67f, 1f, 0.67f, 0f };
     private static readonly float[] WallDepths = { 0f, 6f, 30f };
+    private static readonly Vector2[] LowerRobotSilhouette =
+    {
+        new Vector2(372, 343), new Vector2(391, 343), new Vector2(396, 376), new Vector2(367, 376),
+        new Vector2(355, 357), new Vector2(405, 355), new Vector2(401, 393), new Vector2(357, 394),
+        new Vector2(352, 363), new Vector2(366, 361), new Vector2(363, 399), new Vector2(344, 397),
+        new Vector2(397, 362), new Vector2(414, 364), new Vector2(426, 399), new Vector2(405, 402),
+        new Vector2(366, 389), new Vector2(384, 390), new Vector2(377, 426), new Vector2(356, 425),
+        new Vector2(385, 389), new Vector2(399, 386), new Vector2(413, 425), new Vector2(389, 425)
+    };
     private static readonly Vector2[] RobotHead =
     {
         new Vector2(1726, 339), new Vector2(1748, 337),
@@ -46,12 +55,19 @@ public sealed class MenuReflectorLayer : MaskableGraphic
     private Layer kind;
     private Texture plate;
     private float angle = 0.64f;
+    private bool upperLeft;
+    private Vector2 Origin => upperLeft ? new Vector2(534f, 225f) : new Vector2(1569f, 279f);
+    private float WallSlope => upperLeft ? 0.14f : 0.112f;
+    private float WallStart => upperLeft ? 340f : 1510f;
+    private float WallEnd => upperLeft ? 436f : 1920f;
 
     public override Texture mainTexture => plate != null ? plate : base.mainTexture;
 
-    public void Configure(Layer layer, Texture background)
+    public void Configure(Layer layer, Texture background, bool isUpperLeft)
     {
         kind = layer;
+        upperLeft = isUpperLeft;
+        angle = upperLeft ? 2.48f : 0.64f;
         plate = layer == Layer.Wall || layer == Layer.Robot ? background : null;
         raycastTarget = false;
         SetAllDirty();
@@ -72,13 +88,21 @@ public sealed class MenuReflectorLayer : MaskableGraphic
                 DrawBeam(mesh);
                 break;
             case Layer.Wall:
-                AddQuad(mesh, new Vector2(1510f, WallY(1510f)), new Vector2(1920f, WallY(1920f)),
-                    new Vector2(1920f, 565f), new Vector2(1510f, 565f));
+                AddQuad(mesh, new Vector2(WallStart, WallY(WallStart)), new Vector2(WallEnd, WallY(WallEnd)),
+                    new Vector2(WallEnd, 565f), new Vector2(WallStart, 565f));
                 break;
             case Layer.WallLight:
                 DrawWallLight(mesh);
                 break;
             case Layer.Robot:
+                if (upperLeft)
+                {
+                    for (int i = 0; i < LowerRobotSilhouette.Length; i += 4)
+                        AddQuad(mesh, LowerRobotSilhouette[i], LowerRobotSilhouette[i + 1],
+                            LowerRobotSilhouette[i + 2], LowerRobotSilhouette[i + 3]);
+                    break;
+                }
+
                 AddQuad(mesh, RobotHead[0], RobotHead[1], RobotHead[2], RobotHead[3]);
                 AddQuad(mesh, RobotBody[0], RobotBody[1], RobotBody[2], RobotBody[3]);
                 AddQuad(mesh, RobotLeftArm[0], RobotLeftArm[1], RobotLeftArm[2], RobotLeftArm[3]);
@@ -111,7 +135,7 @@ public sealed class MenuReflectorLayer : MaskableGraphic
 
     private void DrawWallLight(VertexHelper mesh)
     {
-        float hitX = Origin.x + (WallY(Origin.x) - Origin.y) / (Mathf.Tan(angle) - 0.112f);
+        float hitX = Origin.x + (WallY(Origin.x) - Origin.y) / (Mathf.Tan(angle) - WallSlope);
         Color light = new Color(0.52f, 0.61f, 0.75f);
         for (int row = 0; row < WallDepths.Length; row++)
         {
@@ -119,13 +143,15 @@ public sealed class MenuReflectorLayer : MaskableGraphic
             {
                 float x = hitX + WallOffsets[column];
                 light.a = WallOpacity[column] * (row == 1 ? 0.15f : 0f);
-                AddVertex(mesh, new Vector2(x, WallY(x) + WallDepths[row]), light);
+                float clippedX = Mathf.Clamp(x, WallStart, WallEnd);
+                AddVertex(mesh, new Vector2(clippedX, WallY(clippedX) + WallDepths[row]), light);
             }
         }
         AddGridTriangles(mesh, WallDepths.Length);
     }
 
-    private static float WallY(float x) => 389f + (x - Origin.x) * 0.112f;
+    private float WallY(float x) => upperLeft ? 415f + (x - 340f) * WallSlope
+        : 389f + (x - Origin.x) * WallSlope;
 
     private void AddQuad(VertexHelper mesh, Vector2 a, Vector2 b, Vector2 c, Vector2 d)
     {

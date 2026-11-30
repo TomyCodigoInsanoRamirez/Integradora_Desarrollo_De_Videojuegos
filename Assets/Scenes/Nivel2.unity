@@ -10165,7 +10165,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelIntro
   titulo: Nivel 2
   subtitulo: Las instalaciones
-  fuente: {fileID: 0}
+  fuente: {fileID: 12800000, guid: e5d58b006d65b5a438bace8e51d07f89, type: 3}
   tamanoTitulo: 72
   tamanoSubtitulo: 30
   esperaInicial: 0.3
