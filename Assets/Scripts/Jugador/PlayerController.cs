@@ -83,6 +83,31 @@ public class PlayerController : MonoBehaviour
     private CapsuleCollider2D capsule;
     private Vector2 capsuleSizeDePie;
     private Vector2 capsuleOffsetDePie;
+    private readonly System.Collections.Generic.List<Collider2D> obstaculosCabeza = new System.Collections.Generic.List<Collider2D>(4);
+
+    private bool SinEspacioParaLevantarse()
+    {
+        if (capsule == null || capsule.size.y >= capsuleSizeDePie.y) return false;
+        Bounds bounds = capsule.bounds;
+        float extra = (capsuleSizeDePie.y - capsule.size.y) * Mathf.Abs(transform.lossyScale.y);
+        Vector2 centro = new Vector2(bounds.center.x, bounds.max.y + extra * 0.5f);
+        var filtro = new ContactFilter2D();
+        filtro.SetLayerMask(Physics2D.GetLayerCollisionMask(gameObject.layer));
+        filtro.useTriggers = false;
+        Physics2D.OverlapBox(centro, new Vector2(bounds.size.x * 0.9f, extra * 0.98f),
+            0f, filtro, obstaculosCabeza);
+        foreach (var obstaculo in obstaculosCabeza)
+        {
+            if (obstaculo.attachedRigidbody == rb || Physics2D.GetIgnoreCollision(capsule, obstaculo)) continue;
+            // El tablero del andamio solo sostiene al jugador desde arriba.
+            if (obstaculo.usedByEffector && obstaculo.TryGetComponent<PlatformEffector2D>(out var plataforma)
+                && plataforma.isActiveAndEnabled && plataforma.useOneWay
+                && (!plataforma.useColliderMask || (plataforma.colliderMask & (1 << gameObject.layer)) != 0))
+                continue;
+            return true;
+        }
+        return false;
+    }
     private AudioSource pasosSource;
     private float alturaMaximaEnAire;
 
@@ -130,6 +155,14 @@ public class PlayerController : MonoBehaviour
             aimUp = false;
             aimDown = false;
             jumpKeyPressed = false;
+        }
+
+        bool bajoTecho = SinEspacioParaLevantarse();
+        if (bajoTecho)
+        {
+            aimDown = true;
+            aimUp = false;
+            jumpRequested = false;
         }
 
         // La pose de disparo quieto se suelta en cuanto cambia algo: se mueve, deja el suelo, salta o
@@ -224,7 +257,8 @@ public class PlayerController : MonoBehaviour
 
         // Se consulta el estado aunque el Animator esté desactivado: la pose congelada al disparar sigue siendo la última
         AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
-        bool agachado = state.IsName(DisparoAgachadoStateName) || state.IsName(DisparoAgachadoAvanzandoStateName);
+        bool agachado = (isGrounded && aimDown) || state.IsName(DisparoAgachadoStateName)
+            || state.IsName(DisparoAgachadoAvanzandoStateName) || SinEspacioParaLevantarse();
 
         float altura = capsuleSizeDePie.y * (agachado ? alturaAgachado : 1f);
         float baseY = capsuleOffsetDePie.y - capsuleSizeDePie.y * 0.5f;

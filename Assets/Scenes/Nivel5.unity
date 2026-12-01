@@ -21101,7 +21101,7 @@ MonoBehaviour:
   corazonVacio: {fileID: 21300000, guid: e609f6fe940d91148acf68e3fe8433de, type: 3}
   barraMarco: {fileID: 21300000, guid: 3bfcf577a45234d42bb522bda5107a41, type: 3}
   barraRelleno: {fileID: 21300000, guid: 4c399c0fad9ece7419658747a935b6c0, type: 3}
-  fuente: {fileID: 0}
+  fuente: {fileID: 12800000, guid: e5d58b006d65b5a438bace8e51d07f89, type: 3}
   margen: {x: 24, y: 20}
   escala: 1
   tamanoCorazon: 34

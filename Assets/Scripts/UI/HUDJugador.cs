@@ -168,20 +168,23 @@ public class HUDJugador : MonoBehaviour
         cont.sizeDelta = new Vector2(420f, 180f);
         cont.localScale = Vector3.one * escala;
 
-        // Cintilla amarilla con el nombre (detrás del marco)
+        // Placa de identificación del escuadrón
         var cintilla = CrearImagen("Cintilla", cont, cintillaNombre, new Vector2(113f, 10f), new Vector2(292f, 38f));
+        cintilla.color = new Color32(47, 55, 68, 255);
+        var acento = CrearImagen("Acento", cont, null, new Vector2(159f, 16f), new Vector2(4f, 26f));
+        acento.color = new Color32(226, 43, 60, 255);
         var nombreGO = new GameObject("Nombre", typeof(RectTransform), typeof(Text));
         var nombreRT = nombreGO.GetComponent<RectTransform>();
         nombreRT.SetParent(cintilla.rectTransform, false);
         nombreRT.anchorMin = Vector2.zero;
         nombreRT.anchorMax = Vector2.one;
-        nombreRT.offsetMin = new Vector2(53f, 0f);
+        nombreRT.offsetMin = new Vector2(60f, 0f);
         nombreRT.offsetMax = new Vector2(-8f, 0f);
         nombreTxt = nombreGO.GetComponent<Text>();
         nombreTxt.font = f;
         nombreTxt.fontSize = 28;
-        nombreTxt.fontStyle = FontStyle.Bold;
-        nombreTxt.color = new Color(0.08f, 0.08f, 0.1f);
+        nombreTxt.fontStyle = FontStyle.Normal;
+        nombreTxt.color = new Color32(244, 239, 228, 255);
         nombreTxt.alignment = TextAnchor.MiddleLeft;
         nombreTxt.horizontalOverflow = HorizontalWrapMode.Overflow;
         nombreTxt.verticalOverflow = VerticalWrapMode.Overflow;
@@ -210,8 +213,9 @@ public class HUDJugador : MonoBehaviour
         }
 
         // Barra de vida: marco oscuro y relleno verde que se recorta de derecha a izquierda
-        CrearImagen("BarraMarco", cont, barraMarco, new Vector2(166f, 113f), new Vector2(246f, 24f));
-        barraImg = CrearImagen("BarraRelleno", cont, barraRelleno, new Vector2(170f, 117f), new Vector2(238f, 16f));
+        CrearImagen("BarraMarco", cont, barraMarco, new Vector2(166f, 113f), new Vector2(246f, 17f)).color = new Color32(108, 119, 135, 255);
+        barraImg = CrearImagen("BarraRelleno", cont, barraRelleno, new Vector2(170f, 117f), new Vector2(238f, 9f));
+        barraImg.color = new Color32(201, 247, 233, 255);
         barraImg.type = Image.Type.Filled;
         barraImg.fillMethod = Image.FillMethod.Horizontal;
         barraImg.fillOrigin = (int)Image.OriginHorizontal.Left;
