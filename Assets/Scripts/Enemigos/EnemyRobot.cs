@@ -72,6 +72,7 @@ public class EnemyRobot : MonoBehaviour, IDamageable
     private Vector3 firePointLocal;
     private AudioSource audioSource;
     private Collider2D col;
+    private SaltoDeObstaculo salto;
 
     private enum Embestida { Ninguna, Aviso, Corriendo, Recuperacion }
     private Embestida embestida = Embestida.Ninguna;
@@ -100,11 +101,13 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         spawnPosition = transform.position;
         health = maxHealth;
         col = GetComponent<Collider2D>();
+        salto = new SaltoDeObstaculo(col);
         if (spriteRenderer != null) colorBase = spriteRenderer.color;
     }
 
     private void Update()
     {
+        if (salto.Continuar()) return;
         Collider2D hit = Physics2D.OverlapCircle(transform.position, detectionRadius, playerLayer);
         bool loVeia = player != null;
         player = (hit != null && hit.CompareTag("Player")) ? hit.transform : null;
@@ -125,7 +128,7 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         {
             // Una ráfaga empezada se termina aunque el jugador salga del radio
             if (player != null) FacePlayer();
-            else rb.linearVelocity = Vector2.zero;
+            else rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
 
             if (Time.time >= burstEndTime)
             {
@@ -135,6 +138,8 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         }
         else if (player != null)
         {
+            int direccion = player.position.x < transform.position.x ? -1 : 1;
+            if (salto.Intentar(direccion, patrolSpeed)) return;
             FacePlayer();
 
             fireCooldown -= Time.deltaTime;
@@ -340,7 +345,7 @@ public class EnemyRobot : MonoBehaviour, IDamageable
     {
         facingLeft = player.position.x < transform.position.x;
         ApplyVisual(shootSpriteFacesLeftByDefault, shootVisualOffset);
-        rb.linearVelocity = Vector2.zero;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
     }
 
     private void Patrol()
@@ -354,6 +359,7 @@ public class EnemyRobot : MonoBehaviour, IDamageable
         rb.linearVelocity = new Vector2(patrolDirection * patrolSpeed, rb.linearVelocity.y);
         facingLeft = patrolDirection < 0;
         ApplyVisual(walkSpriteFacesLeftByDefault, walkVisualOffset);
+        salto.Intentar(patrolDirection, patrolSpeed);
     }
 
     private void ApplyVisual(bool spriteFacesLeftByDefault, Vector2 offset)

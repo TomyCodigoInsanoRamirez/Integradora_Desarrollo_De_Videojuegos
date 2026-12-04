@@ -68,7 +68,11 @@ public class PlayerController : MonoBehaviour
     private Collider2D col;
     private float moveInput;
     private bool isGrounded;
+    private ContactFilter2D filtroDeApoyo;
     public bool EstaEnSuelo => isGrounded;
+    private AguaNadable agua;
+    private float direccionNado;
+    private bool saltoDesdeAgua;
     private bool jumpRequested;
     private bool shootRequested;
     private bool aimUp;
@@ -83,6 +87,31 @@ public class PlayerController : MonoBehaviour
     private CapsuleCollider2D capsule;
     private Vector2 capsuleSizeDePie;
     private Vector2 capsuleOffsetDePie;
+    private readonly System.Collections.Generic.List<Collider2D> obstaculosCabeza = new System.Collections.Generic.List<Collider2D>(4);
+
+    private bool SinEspacioParaLevantarse()
+    {
+        if (capsule == null || capsule.size.y >= capsuleSizeDePie.y) return false;
+        Bounds bounds = capsule.bounds;
+        float extra = (capsuleSizeDePie.y - capsule.size.y) * Mathf.Abs(transform.lossyScale.y);
+        Vector2 centro = new Vector2(bounds.center.x, bounds.max.y + extra * 0.5f);
+        var filtro = new ContactFilter2D();
+        filtro.SetLayerMask(Physics2D.GetLayerCollisionMask(gameObject.layer));
+        filtro.useTriggers = false;
+        Physics2D.OverlapBox(centro, new Vector2(bounds.size.x * 0.9f, extra * 0.98f),
+            0f, filtro, obstaculosCabeza);
+        foreach (var obstaculo in obstaculosCabeza)
+        {
+            if (obstaculo.attachedRigidbody == rb || Physics2D.GetIgnoreCollision(capsule, obstaculo)) continue;
+            // El tablero del andamio solo sostiene al jugador desde arriba.
+            if (obstaculo.usedByEffector && obstaculo.TryGetComponent<PlatformEffector2D>(out var plataforma)
+                && plataforma.isActiveAndEnabled && plataforma.useOneWay
+                && (!plataforma.useColliderMask || (plataforma.colliderMask & (1 << gameObject.layer)) != 0))
+                continue;
+            return true;
+        }
+        return false;
+    }
     private AudioSource pasosSource;
     private float alturaMaximaEnAire;
 
@@ -90,6 +119,8 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        filtroDeApoyo.SetNormalAngle(42f, 138f);
+        filtroDeApoyo.useTriggers = false;
         capsule = col as CapsuleCollider2D;
         if (capsule != null)
         {
@@ -130,6 +161,15 @@ public class PlayerController : MonoBehaviour
             aimUp = false;
             aimDown = false;
             jumpKeyPressed = false;
+        }
+
+        direccionNado = (aimUp ? 1f : 0f) - (aimDown ? 1f : 0f);
+        bool bajoTecho = SinEspacioParaLevantarse();
+        if (bajoTecho)
+        {
+            aimDown = true;
+            aimUp = false;
+            jumpRequested = false;
         }
 
         // La pose de disparo quieto se suelta en cuanto cambia algo: se mueve, deja el suelo, salta o
@@ -190,6 +230,8 @@ public class PlayerController : MonoBehaviour
     // movía o se quedaba sin animaciones.
     private void OnDisable()
     {
+        agua = null;
+        saltoDesdeAgua = false;
         StopAllCoroutines();
         disparoAvanzandoRoutine = null;
         currentAvanzandoState = null;
@@ -218,35 +260,75 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void LateUpdate()
+    private void ActualizarCapsulaAgachado()
     {
         if (capsule == null || animator == null) return;
 
         // Se consulta el estado aunque el Animator esté desactivado: la pose congelada al disparar sigue siendo la última
         AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
-        bool agachado = state.IsName(DisparoAgachadoStateName) || state.IsName(DisparoAgachadoAvanzandoStateName);
+        bool agachado = (isGrounded && aimDown) || state.IsName(DisparoAgachadoStateName)
+            || state.IsName(DisparoAgachadoAvanzandoStateName) || SinEspacioParaLevantarse();
 
         float altura = capsuleSizeDePie.y * (agachado ? alturaAgachado : 1f);
+        if (capsule.size.y == altura) return;
+
+        // Cambiar la forma después de leer los contactos deja que la física los regenere antes de la siguiente lectura.
         float baseY = capsuleOffsetDePie.y - capsuleSizeDePie.y * 0.5f;
         capsule.size = new Vector2(capsuleSizeDePie.x, altura);
         capsule.offset = new Vector2(capsuleOffsetDePie.x, baseY + altura * 0.5f);
     }
 
+    private void OnTriggerStay2D(Collider2D otro)
+    {
+        if (agua == null && otro.TryGetComponent<AguaNadable>(out var zona)) agua = zona;
+    }
+
+    private void OnTriggerExit2D(Collider2D otro)
+    {
+        if (agua != null && otro.gameObject == agua.gameObject)
+        {
+            agua = null;
+            saltoDesdeAgua = false;
+        }
+    }
+
+    private void Nadar()
+    {
+        float dt = Time.fixedDeltaTime;
+        float profundidad = agua.Superficie - col.bounds.center.y;
+        float objetivoY = direccionNado == 0f
+            ? Mathf.Clamp((profundidad - 0.25f) * 3f, -3f, 3f)
+            : direccionNado * 4f;
+        Vector2 v = rb.linearVelocity;
+        v.x = Mathf.MoveTowards(v.x, moveInput * moveSpeed * 0.65f, acceleration * dt);
+        if (jumpRequested && profundidad < 0.85f)
+        {
+            saltoDesdeAgua = true;
+            v.y = jumpForce;
+        }
+        else if (!saltoDesdeAgua || v.y <= 0f)
+        {
+            saltoDesdeAgua = false;
+            v.y = Mathf.MoveTowards(v.y, objetivoY, 22f * dt) - Physics2D.gravity.y * rb.gravityScale * dt;
+        }
+        jumpRequested = false;
+        isGrounded = false;
+        alturaMaximaEnAire = rb.position.y;
+        rb.linearVelocity = v;
+    }
+
     private void FixedUpdate()
     {
-        Vector2 checkPoint = new Vector2(col.bounds.center.x, col.bounds.min.y);
-        bool wasGrounded = isGrounded;
-        isGrounded = false;
-        Collider2D[] hits = Physics2D.OverlapCircleAll(checkPoint, groundCheckRadius);
-        foreach (Collider2D hit in hits)
+        if (agua != null && agua.isActiveAndEnabled)
         {
-            // Triggers (checkpoints, zonas, objetos) y colliders que el jugador atraviesa (el jefe) no son suelo
-            if (hit != null && hit != col && !hit.isTrigger && !Physics2D.GetIgnoreCollision(col, hit))
-            {
-                isGrounded = true;
-                break;
-            }
+            Nadar();
+            ActualizarCapsulaAgachado();
+            return;
         }
+        bool wasGrounded = isGrounded;
+        // Solo los contactos que sostienen el cuerpo permiten saltar.
+        isGrounded = col.IsTouching(filtroDeApoyo);
+        ActualizarCapsulaAgachado();
 
         // Se mide desde el punto más alto en el aire, así cuenta igual un salto que caer de una plataforma
         if (!isGrounded)

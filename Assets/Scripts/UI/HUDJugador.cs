@@ -10,11 +10,11 @@ using UnityEngine.UI;
 public class HUDJugador : MonoBehaviour
 {
     [Header("Sprites comunes")]
-    [SerializeField] private Sprite cintillaNombre;
     [SerializeField] private Sprite corazonLleno;
     [SerializeField] private Sprite corazonVacio;
     [SerializeField] private Sprite barraMarco;
-    [SerializeField] private Sprite barraRelleno;
+
+
     [SerializeField] private Font fuente;   // Vacío = fuente por defecto de Unity
 
     [Header("Posición y tamaño")]
@@ -41,6 +41,7 @@ public class HUDJugador : MonoBehaviour
     private PlayerHealth jugador;
     private PerfilHUD perfil;
 
+    private RectTransform placa;
     private Image marcoImg;
     private Image retratoImg;
     private Text nombreTxt;
@@ -70,7 +71,8 @@ public class HUDJugador : MonoBehaviour
 
         // Barra: baja suave hacia la vida real; al reaparecer (vida llena) sube igual de suave
         barraMostrada = Mathf.MoveTowards(barraMostrada, fraccion, velocidadBarra * Time.deltaTime * Mathf.Max(0.15f, Mathf.Abs(barraMostrada - fraccion)));
-        barraImg.fillAmount = barraMostrada;
+        barraImg.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 192f * barraMostrada);
+        barraImg.color = fraccion <= umbralTemblor ? new Color32(255, 112, 86, 255) : new Color32(117, 221, 193, 255);
 
         ActualizarRetrato(maximos, restantes);
     }
@@ -94,6 +96,8 @@ public class HUDJugador : MonoBehaviour
 
     private void ActualizarCorazones(int maximos, int restantes, float fraccion)
     {
+        float ancho = Mathf.Max(278f, 118f + (Mathf.Min(maximos, MaxCorazones) - 1) * separacionCorazones);
+        if (placa.sizeDelta.x != ancho) placa.sizeDelta = new Vector2(ancho, 120f);
         int actual = restantes - 1;   // el corazón que se está gastando
         bool tiembla = fraccion <= umbralTemblor && !jugador.EstaMuerto;
 
@@ -168,20 +172,25 @@ public class HUDJugador : MonoBehaviour
         cont.sizeDelta = new Vector2(420f, 180f);
         cont.localScale = Vector3.one * escala;
 
-        // Cintilla amarilla con el nombre (detrás del marco)
-        var cintilla = CrearImagen("Cintilla", cont, cintillaNombre, new Vector2(113f, 10f), new Vector2(292f, 38f));
+        var soporte = new GameObject("Placa de estado", typeof(RectTransform), typeof(PlacaHUD));
+        placa = soporte.GetComponent<RectTransform>();
+        placa.SetParent(cont, false);
+        placa.anchorMin = placa.anchorMax = placa.pivot = new Vector2(0f, 1f);
+        placa.anchoredPosition = new Vector2(104f, -20f);
+        placa.sizeDelta = new Vector2(278f, 120f);
+        soporte.GetComponent<PlacaHUD>().raycastTarget = false;
         var nombreGO = new GameObject("Nombre", typeof(RectTransform), typeof(Text));
         var nombreRT = nombreGO.GetComponent<RectTransform>();
-        nombreRT.SetParent(cintilla.rectTransform, false);
-        nombreRT.anchorMin = Vector2.zero;
+        nombreRT.SetParent(placa, false);
+        nombreRT.anchorMin = new Vector2(0f, 1f);
         nombreRT.anchorMax = Vector2.one;
-        nombreRT.offsetMin = new Vector2(53f, 0f);
-        nombreRT.offsetMax = new Vector2(-8f, 0f);
+        nombreRT.offsetMin = new Vector2(47f, -50f);
+        nombreRT.offsetMax = new Vector2(-47f, -2f);
         nombreTxt = nombreGO.GetComponent<Text>();
         nombreTxt.font = f;
         nombreTxt.fontSize = 28;
-        nombreTxt.fontStyle = FontStyle.Bold;
-        nombreTxt.color = new Color(0.08f, 0.08f, 0.1f);
+        nombreTxt.fontStyle = FontStyle.Normal;
+        nombreTxt.color = new Color32(244, 239, 228, 255);
         nombreTxt.alignment = TextAnchor.MiddleLeft;
         nombreTxt.horizontalOverflow = HorizontalWrapMode.Overflow;
         nombreTxt.verticalOverflow = VerticalWrapMode.Overflow;
@@ -199,7 +208,7 @@ public class HUDJugador : MonoBehaviour
         posicionesCorazones = new Vector2[MaxCorazones];
         for (int i = 0; i < MaxCorazones; i++)
         {
-            Vector2 centro = new Vector2(186f + i * separacionCorazones, -82f);
+            Vector2 centro = new Vector2(168f + i * separacionCorazones, -96f);
             var img = CrearImagen("Corazon" + (i + 1), cont, corazonLleno, Vector2.zero, new Vector2(tamanoCorazon, tamanoCorazon));
             img.rectTransform.pivot = new Vector2(0.5f, 0.5f);
             img.rectTransform.anchoredPosition = centro;
@@ -210,11 +219,9 @@ public class HUDJugador : MonoBehaviour
         }
 
         // Barra de vida: marco oscuro y relleno verde que se recorta de derecha a izquierda
-        CrearImagen("BarraMarco", cont, barraMarco, new Vector2(166f, 113f), new Vector2(246f, 24f));
-        barraImg = CrearImagen("BarraRelleno", cont, barraRelleno, new Vector2(170f, 117f), new Vector2(238f, 16f));
-        barraImg.type = Image.Type.Filled;
-        barraImg.fillMethod = Image.FillMethod.Horizontal;
-        barraImg.fillOrigin = (int)Image.OriginHorizontal.Left;
+        CrearImagen("BarraMarco", cont, barraMarco, new Vector2(150f, 119f), new Vector2(198f, 14f)).color = new Color32(108, 119, 135, 255);
+        barraImg = CrearImagen("BarraRelleno", cont, null, new Vector2(153f, 122f), new Vector2(192f, 8f));
+        barraImg.color = new Color32(117, 221, 193, 255);
     }
 
     // Imagen con origen arriba-izquierda dentro del contenedor (posicion.y hacia abajo)

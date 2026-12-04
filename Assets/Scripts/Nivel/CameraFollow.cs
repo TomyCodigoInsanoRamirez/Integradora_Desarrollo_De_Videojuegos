@@ -8,6 +8,13 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private Vector2 offset = new Vector2(3f, 0f);
     [Tooltip("Ancho de la zona en la que el personaje se puede mover sin que la cámara lo siga en X")]
     [SerializeField] private float deadZoneWidth = 2f;
+    [SerializeField] private bool anticiparRegreso;
+    [Tooltip("Borde izquierdo visible del escenario, si tiene límite.")]
+    [SerializeField] private Transform limiteIzquierdo;
+    [Tooltip("Suelo de la caída que debe verse al acercarse a cualquiera de sus dos bordes.")]
+    [SerializeField] private BoxCollider2D fondoBarranco;
+    private float ultimaX;
+    private float avanceCamara;
 
     private Vector3 velocity;
     private float focusX;
@@ -80,12 +87,19 @@ public class CameraFollow : MonoBehaviour
     public void SetTarget(Transform newTarget)
     {
         target = newTarget;
-        if (target != null) focusX = target.position.x + offset.x;
+        if (target != null) InicializarEncuadre();
     }
 
     private void Start()
     {
-        if (target != null) focusX = target.position.x + offset.x;
+        if (target != null) InicializarEncuadre();
+    }
+
+    private void InicializarEncuadre()
+    {
+        ultimaX = target.position.x;
+        avanceCamara = offset.x;
+        focusX = ultimaX + avanceCamara;
     }
 
     private void LateUpdate()
@@ -93,7 +107,11 @@ public class CameraFollow : MonoBehaviour
         if (target == null) return;
 
         // La cámara solo se desplaza en X cuando el personaje sale de la zona muerta
-        float desiredX = target.position.x + offset.x;
+        float xJugador = target.position.x;
+        if (anticiparRegreso && !enArena)
+            avanceCamara = Mathf.Clamp(avanceCamara + xJugador - ultimaX, -Mathf.Abs(offset.x), Mathf.Abs(offset.x));
+        ultimaX = xJugador;
+        float desiredX = xJugador + (anticiparRegreso && !enArena ? avanceCamara : offset.x);
         float halfZone = deadZoneWidth * 0.5f;
         if (desiredX > focusX + halfZone) focusX = desiredX - halfZone;
         else if (desiredX < focusX - halfZone) focusX = desiredX + halfZone;
@@ -102,6 +120,16 @@ public class CameraFollow : MonoBehaviour
             focusX,
             target.position.y + offset.y,
             transform.position.z);
+
+        if (!enArena && fondoBarranco != null && cam != null)
+        {
+            Bounds fondo = fondoBarranco.bounds;
+            float distancia = Mathf.Max(0f, Mathf.Max(fondo.min.x - xJugador, xJugador - fondo.max.x));
+            float mezcla = 1f - Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(distancia / 5f));
+            float centroParaVerFondo = fondo.max.y + cam.orthographicSize * 0.8f;
+            centroParaVerFondo = Mathf.Max(centroParaVerFondo, targetPosition.y - cam.orthographicSize * 0.65f);
+            targetPosition.y = Mathf.Lerp(targetPosition.y, Mathf.Min(targetPosition.y, centroParaVerFondo), mezcla);
+        }
 
         // Zoom gradual hacia el tamaño pedido (arena o el normal al salir)
         if (cam != null && tamanoObjetivo > 0f)
@@ -120,6 +148,13 @@ public class CameraFollow : MonoBehaviour
             targetPosition = new Vector3(x, arenaCentroY, targetPosition.z);
             focusX = x;
         }
+        bool limitarInicio = !enArena && limiteIzquierdo != null && cam != null;
+        float minimoX = limitarInicio ? limiteIzquierdo.position.x + cam.orthographicSize * cam.aspect : 0f;
+        if (limitarInicio)
+        {
+            targetPosition.x = Mathf.Max(targetPosition.x, minimoX);
+            focusX = targetPosition.x;
+        }
 
         // El suavizado se calcula sin la sacudida, para que esta no altere el seguimiento
         if (!hasSmoothed) { smoothedPosition = transform.position; hasSmoothed = true; }
@@ -133,6 +168,8 @@ public class CameraFollow : MonoBehaviour
             shake = (Vector3)(Random.insideUnitCircle * shakeAmount * k);
         }
 
-        transform.position = smoothedPosition + shake;
+        Vector3 posicion = smoothedPosition + shake;
+        if (limitarInicio) posicion.x = Mathf.Max(posicion.x, minimoX);
+        transform.position = posicion;
     }
 }

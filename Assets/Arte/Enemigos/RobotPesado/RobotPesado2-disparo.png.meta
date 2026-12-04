@@ -192,10 +192,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 1024
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -212,12 +212,12 @@ TextureImporter:
       name: RobotPesado2-disparo_1
       rect:
         serializedVersion: 2
-        x: 256
+        x: 288
         y: 1024
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,12 +234,12 @@ TextureImporter:
       name: RobotPesado2-disparo_2
       rect:
         serializedVersion: 2
-        x: 512
+        x: 576
         y: 1024
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +256,12 @@ TextureImporter:
       name: RobotPesado2-disparo_3
       rect:
         serializedVersion: 2
-        x: 768
+        x: 864
         y: 1024
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +278,12 @@ TextureImporter:
       name: RobotPesado2-disparo_4
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1152
         y: 1024
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,12 +300,12 @@ TextureImporter:
       name: RobotPesado2-disparo_9
       rect:
         serializedVersion: 2
-        x: 256
+        x: 288
         y: 768
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,10 +324,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 768
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -344,12 +344,12 @@ TextureImporter:
       name: RobotPesado2-disparo_19
       rect:
         serializedVersion: 2
-        x: 512
+        x: 576
         y: 768
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -366,12 +366,12 @@ TextureImporter:
       name: RobotPesado2-disparo_20
       rect:
         serializedVersion: 2
-        x: 768
+        x: 864
         y: 768
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -388,12 +388,12 @@ TextureImporter:
       name: RobotPesado2-disparo_22
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1152
         y: 768
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,10 +412,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 512
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -432,12 +432,12 @@ TextureImporter:
       name: RobotPesado2-disparo_26
       rect:
         serializedVersion: 2
-        x: 256
+        x: 288
         y: 512
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -454,12 +454,12 @@ TextureImporter:
       name: RobotPesado2-disparo_27
       rect:
         serializedVersion: 2
-        x: 512
+        x: 576
         y: 512
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -476,12 +476,12 @@ TextureImporter:
       name: RobotPesado2-disparo_30
       rect:
         serializedVersion: 2
-        x: 768
+        x: 864
         y: 512
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -498,12 +498,12 @@ TextureImporter:
       name: RobotPesado2-disparo_33
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1152
         y: 512
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -522,10 +522,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 256
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -542,12 +542,12 @@ TextureImporter:
       name: RobotPesado2-disparo_37
       rect:
         serializedVersion: 2
-        x: 256
+        x: 288
         y: 256
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -564,12 +564,12 @@ TextureImporter:
       name: RobotPesado2-disparo_39
       rect:
         serializedVersion: 2
-        x: 512
+        x: 576
         y: 256
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -586,12 +586,12 @@ TextureImporter:
       name: RobotPesado2-disparo_42
       rect:
         serializedVersion: 2
-        x: 768
+        x: 864
         y: 256
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -608,12 +608,12 @@ TextureImporter:
       name: RobotPesado2-disparo_44
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1152
         y: 256
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -632,10 +632,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -652,12 +652,12 @@ TextureImporter:
       name: RobotPesado2-disparo_50
       rect:
         serializedVersion: 2
-        x: 256
+        x: 288
         y: 0
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -674,12 +674,12 @@ TextureImporter:
       name: RobotPesado2-disparo_51
       rect:
         serializedVersion: 2
-        x: 512
+        x: 576
         y: 0
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -696,12 +696,12 @@ TextureImporter:
       name: RobotPesado2-disparo_54
       rect:
         serializedVersion: 2
-        x: 768
+        x: 864
         y: 0
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -718,12 +718,12 @@ TextureImporter:
       name: RobotPesado2-disparo_56
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1152
         y: 0
-        width: 256
+        width: 288
         height: 256
       alignment: 9
-      pivot: {x: 0.5857, y: 0.3616}
+      pivot: {x: 0.631733333, y: 0.3616}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

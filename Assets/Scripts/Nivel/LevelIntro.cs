@@ -131,31 +131,36 @@ public class LevelIntro : MonoBehaviour
         textos = textosGO.GetComponent<CanvasGroup>();
         textos.blocksRaycasts = false;
 
-        CrearTexto(textosGO.transform, "Titulo", titulo.ToUpper(), f, tamanoTitulo, FontStyle.Bold, new Vector2(0f, 40f), Color.white);
-        CrearTexto(textosGO.transform, "Subtitulo", subtitulo, f, tamanoSubtitulo, FontStyle.Normal, new Vector2(0f, -30f), new Color(0.78f, 0.82f, 0.88f));
+        CrearTexto(textosGO.transform, "Titulo", titulo.ToUpperInvariant(), f, tamanoTitulo, new Vector2(0f, 64f), new Color32(245, 240, 229, 255));
+        CrearTexto(textosGO.transform, "Subtitulo", subtitulo, f, tamanoSubtitulo, Vector2.zero, new Color32(226, 229, 234, 255));
 
-        // Línea fina entre título y subtítulo
+        // Acento de la misión sobre el título
         var linea = new GameObject("Linea", typeof(RectTransform), typeof(Image));
         linea.transform.SetParent(textosGO.transform, false);
         var rt = linea.GetComponent<RectTransform>();
-        rt.sizeDelta = new Vector2(420f, 2f);
-        rt.anchoredPosition = new Vector2(0f, 2f);
-        linea.GetComponent<Image>().color = new Color(1f, 1f, 1f, 0.45f);
+        rt.anchorMin = rt.anchorMax = new Vector2(0.065f, 0.17f);
+        rt.pivot = new Vector2(0f, 0.5f);
+        rt.sizeDelta = new Vector2(56f, 5f);
+        rt.anchoredPosition = new Vector2(0f, 119f);
+        linea.GetComponent<Image>().color = new Color32(235, 47, 61, 255);
     }
 
-    private static void CrearTexto(Transform padre, string nombre, string contenido, Font f, int tamano, FontStyle estilo, Vector2 pos, Color color)
+    private static void CrearTexto(Transform padre, string nombre, string contenido, Font f, int tamano, Vector2 pos, Color color)
     {
         var go = new GameObject(nombre, typeof(RectTransform), typeof(Text), typeof(Shadow));
         go.transform.SetParent(padre, false);
         var rt = go.GetComponent<RectTransform>();
-        rt.sizeDelta = new Vector2(1600f, tamano * 1.6f);
+        rt.anchorMin = new Vector2(0.065f, 0.17f);
+        rt.anchorMax = new Vector2(0.935f, 0.17f);
+        rt.pivot = new Vector2(0f, 0.5f);
+        rt.sizeDelta = new Vector2(0f, tamano * 1.6f);
         rt.anchoredPosition = pos;
         var txt = go.GetComponent<Text>();
         txt.text = contenido;
         txt.font = f;
         txt.fontSize = tamano;
-        txt.fontStyle = estilo;
-        txt.alignment = TextAnchor.MiddleCenter;
+        txt.raycastTarget = false;
+        txt.alignment = TextAnchor.MiddleLeft;
         txt.color = color;
         txt.horizontalOverflow = HorizontalWrapMode.Overflow;
         var sombra = go.GetComponent<Shadow>();
