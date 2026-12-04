@@ -11,6 +11,8 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private bool anticiparRegreso;
     [Tooltip("Borde izquierdo visible del escenario, si tiene límite.")]
     [SerializeField] private Transform limiteIzquierdo;
+    [Tooltip("Suelo de la caída que debe verse al acercarse a cualquiera de sus dos bordes.")]
+    [SerializeField] private BoxCollider2D fondoBarranco;
     private float ultimaX;
     private float avanceCamara;
 
@@ -118,6 +120,16 @@ public class CameraFollow : MonoBehaviour
             focusX,
             target.position.y + offset.y,
             transform.position.z);
+
+        if (!enArena && fondoBarranco != null && cam != null)
+        {
+            Bounds fondo = fondoBarranco.bounds;
+            float distancia = Mathf.Max(0f, Mathf.Max(fondo.min.x - xJugador, xJugador - fondo.max.x));
+            float mezcla = 1f - Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(distancia / 5f));
+            float centroParaVerFondo = fondo.max.y + cam.orthographicSize * 0.8f;
+            centroParaVerFondo = Mathf.Max(centroParaVerFondo, targetPosition.y - cam.orthographicSize * 0.65f);
+            targetPosition.y = Mathf.Lerp(targetPosition.y, Mathf.Min(targetPosition.y, centroParaVerFondo), mezcla);
+        }
 
         // Zoom gradual hacia el tamaño pedido (arena o el normal al salir)
         if (cam != null && tamanoObjetivo > 0f)

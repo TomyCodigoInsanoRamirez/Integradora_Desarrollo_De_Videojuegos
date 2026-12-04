@@ -53,11 +53,13 @@ public class KamikazeRobot : MonoBehaviour, IDamageable
     private float stateTime;
     private int dir = -1;   // -1 izquierda, 1 derecha
     private float baseGravity;
+    private SaltoDeObstaculo salto;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        salto = new SaltoDeObstaculo(col);
         if (animator == null) animator = GetComponentInChildren<Animator>();
         if (spriteRenderer == null) spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         health = maxHealth;
@@ -83,11 +85,14 @@ public class KamikazeRobot : MonoBehaviour, IDamageable
                 break;
 
             case State.Corriendo:
+                if (salto.Continuar()) break;
                 if (player == null) { Enter(State.Esperando); break; }
                 float dx = player.position.x - transform.position.x;
                 Face(dx);
+                if (salto.Intentar(dir, runSpeed)) break;
                 rb.linearVelocity = new Vector2(dir * runSpeed, rb.linearVelocity.y);
-                if (Mathf.Abs(dx) <= triggerDistance) Enter(State.Cargando);
+                if (Mathf.Abs(dx) <= triggerDistance && Mathf.Abs(player.position.y - transform.position.y) < 1.5f)
+                    Enter(State.Cargando);
                 break;
 
             case State.Cargando:
@@ -157,9 +162,15 @@ public class KamikazeRobot : MonoBehaviour, IDamageable
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        // Durante el salto, cualquier choque (suelo, plataforma, jugador) lo detona.
-        // Se ignoran los primeros instantes para que no explote al despegar del suelo.
-        if (state == State.Lanzado && stateTime > 0.15f) Explode();
+        if (state != State.Lanzado || stateTime <= 0.15f) return;
+        if (collision.collider.CompareTag("Player")) { Explode(); return; }
+        for (int i = 0; i < collision.contactCount; i++)
+        {
+            if (collision.GetContact(i).normal.y > 0.55f) { Explode(); return; }
+        }
+        // Si el ataque pega de lado en una roca, recupera la marcha y puede treparla.
+        rb.gravityScale = baseGravity;
+        Enter(State.Corriendo);
     }
 
     public void TakeDamage(float amount)
